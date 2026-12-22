@@ -91,7 +91,7 @@ img{display:block;max-width:100%}a{color:inherit}button,input{font:inherit;color
 
 <style>
 #services{padding-block:clamp(56px,7vw,96px)}.head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:clamp(24px,3vw,40px)}
-.ctl{display:flex;gap:8px}.ctl button{flex:none;width:48px;height:48px;border:0;border-radius:10px;background:var(--mist);display:grid;place-items:center;transition:background-color .15s ease,transform .1s ease-out}.ctl button:active{transform:scale(.95)}.ctl svg{width:20px}
+.ctl{display:flex;flex:none;gap:8px}@media(max-width:600px){#prev,#next{display:none!important}}.ctl button{flex:none;width:48px;height:48px;border:0;border-radius:10px;background:var(--mist);display:grid;place-items:center;transition:background-color .15s ease,transform .1s ease-out}.ctl button:active{transform:scale(.95)}.ctl svg{width:20px}
 .rail{--g:max(clamp(18px,4vw,40px),calc((100vw - 1240px)/2 + 40px));display:flex;gap:clamp(12px,1.6vw,24px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-inline:var(--g);scroll-padding-inline:var(--g)}
 .rail::-webkit-scrollbar{display:none}
 .rail li{flex:none;width:min(84vw,980px);scroll-snap-align:start}
