@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brightsill home cleaning</title>
+<meta name="claude:search" content="Sample website for a home and office cleaning company. Visitors browse services, drag a before and after kitchen photo, see what is cleaned in each room, work out a price, check a ZIP code, call, message on WhatsApp or put together a booking request. Sunlit and evening room photos in teal, sky blue and yellow. Also: cleaning service landing page, maid service site template for a US local business.">
+<meta name="description" content="House and office cleaning. See your price, call, or book online.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect x='3' y='1' width='20' height='20' rx='4' fill='%230b4a52'/%3E%3Cpath d='M3 15 17 1h2a4 4 0 0 1 4 4v1L8 21H7a4 4 0 0 1-4-4z' fill='%23ffc928'/%3E%3Crect y='22' width='26' height='4' rx='2' fill='%230b4a52'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Mona Sans";src:url(https://cdn.jsdelivr.net/npm/@fontsource-variable/mona-sans@5.3.1/files/mona-sans-latin-wdth-normal.woff2) format("woff2");font-weight:200 900;font-stretch:75% 125%;font-display:swap}
+@font-face{font-family:"Mona Sans";src:url(https://cdn.jsdelivr.net/npm/@fontsource-variable/mona-sans@5.3.1/files/mona-sans-latin-ext-wdth-normal.woff2) format("woff2");font-weight:200 900;font-stretch:75% 125%;font-display:swap;unicode-range:U+0100-02BA,U+20A0-20C0}
+:root{color-scheme:light;--ink:#07292f;--teal:#0b4a52;--sky:#c6dde5;--mist:#eaf3f6;--sun:#ffc928;--white:#fff;--soft:#47636a;--line:#c9d9de;--out:cubic-bezier(.23,1,.32,1);--io:cubic-bezier(.77,0,.175,1);--drawer:cubic-bezier(.32,.72,0,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--ink);font:400 17px/1.5 "Mona Sans",-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol,dl,dd,fieldset{margin:0;padding:0;border:0}ul,ol{list-style:none}
+h1,h2{font-weight:640;font-stretch:108%;letter-spacing:-.032em;line-height:1.03;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,60px)}h3{font-size:21px;font-weight:620;letter-spacing:-.012em;line-height:1.2}
+img{display:block;max-width:100%}a{color:inherit}button,input{font:inherit;color:inherit}button{cursor:pointer}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:clamp(18px,4vw,40px)}
+.band{padding-block:clamp(72px,10vw,136px)}
+.lead{font-size:clamp(18px,1.7vw,21px);line-height:1.45;color:var(--soft);max-width:34em;text-wrap:pretty}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border:0;border-radius:99px;background:var(--sun);color:var(--ink);font-weight:620;text-decoration:none;transition:background-color .15s ease,transform .1s ease-out}
+.btn:hover{background:#ffd658}.btn:active{transform:scale(.97)}.btn.w{background:var(--white)}.btn.w:hover{background:var(--mist)}.btn.t{background:var(--teal);color:#fff}.btn.t:hover{background:#0f5d67}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;box-shadow:0 0 0 3px var(--ink)}
+.ic{flex:none;width:20px;height:20px}.btn{gap:10px}.btn.g{--dot:#147a45;background:#147a45;color:#fff}.btn.g:hover{background:#0f6438}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(hover:none){.btn:hover{background:var(--sun)}.btn.g:hover{background:#147a45}.btn.w:hover{background:#fff}}
+.chips label:active,.rail button:active,.arrows button:active,.dock a:active,.navcall:active,[role=tab]:active{transform:scale(.97)}
+@media(prefers-reduced-transparency:reduce){.nav,.bar{background:#fff!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition-property:opacity,color,background-color!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-call" viewBox="0 0 24 24"><path fill="currentColor" d="M7.2 2.8 9.6 7.600a1.6 1.6 0 0 1-.4 1.900L7.5 11a13.5 13.5 0 0 0 5.5 5.500l1.5-1.700a1.6 1.6 0 0 1 1.9-.4l4.8 2.400a1.6 1.6 0 0 1 .8 1.800l-.6 2.200a1.7 1.7 0 0 1-1.7 1.200C10.3 21.5 2.5 13.7 2 4.300a1.7 1.7 0 0 1 1.2-1.700l2.2-.6a1.6 1.6 0 0 1 1.8.8z"/></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.500c-5.5 0-9.8 4-9.8 9 0 1.8.6 3.5 1.6 4.900L2.6 21l5-1.300c1.3.5 2.8.8 4.4.8 5.5 0 9.8-4 9.8-9s-4.3-9-9.8-9z"/><path d="M8 9.800h8M8 13.300h5" stroke="var(--dot,#fff)" stroke-width="1.9" stroke-linecap="round"/></symbol></svg>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;height:60px;margin-bottom:-60px;background:rgba(255,255,255,.72);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%)}
+.nav .wrap{display:flex;align-items:center;gap:30px;height:60px}
+.logo{display:flex;align-items:center;gap:9px;margin-right:auto;font-weight:680;font-size:20px;font-stretch:108%;letter-spacing:-.025em;text-decoration:none}
+.logo svg{width:26px;height:26px}
+.nav nav{display:flex;gap:28px}.nav nav a{font-size:15px;text-decoration:none;padding:12px 0}.nav nav a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px;text-decoration-color:var(--sun)}
+.nav .btn{min-height:40px;padding:0 18px;font-size:15px}
+.navcall{display:flex;align-items:center;gap:8px;min-height:44px;font-size:15px;font-weight:620;text-decoration:none;white-space:nowrap}.navcall .ic{width:17px;height:17px;color:var(--teal)}.navcall:hover span{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:1080px){.nav nav a:nth-child(4){display:none}.nav nav{gap:20px}.nav .wrap{gap:20px}}@media(max-width:940px) and (min-width:821px){.navcall span{display:none}}
+#menu{display:none;width:44px;height:44px;border:0;background:none;padding:12px 10px}
+#menu i{display:block;height:2px;border-radius:2px;background:var(--ink);transition:transform .25s var(--out)}#menu i+i{margin-top:8px}
+#menu[aria-expanded=true] i:first-child{transform:translateY(5px) rotate(45deg)}#menu[aria-expanded=true] i:last-child{transform:translateY(-5px) rotate(-45deg)}
+@media(max-width:820px){.nav .wrap{gap:10px}#menu{display:block;margin-right:-10px}
+.nav nav{position:absolute;inset:60px 0 auto;flex-direction:column;gap:0;padding:8px clamp(18px,4vw,40px) 24px;background:#fff;visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .16s ease-out,transform .16s ease-out,visibility .16s;box-shadow:0 24px 40px -24px rgba(7,41,47,.35)}
+.nav nav.on{visibility:visible;opacity:1;transform:none;transition:opacity .25s var(--out),transform .25s var(--out)}.nav nav a{font-size:24px;font-weight:600;letter-spacing:-.02em;padding:12px 0;border-bottom:1px solid var(--line)}.nav nav a:nth-child(n){display:block}.nav nav a:last-child{border:0}}
+</style>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#top"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="1" width="20" height="20" rx="4" fill="#0b4a52"/><path d="M3 15 17 1h2a4 4 0 0 1 4 4v1L8 21H7a4 4 0 0 1-4-4z" fill="#ffc928"/><rect y="22" width="26" height="4" rx="2" fill="#0b4a52"/></svg><span data-s="name">Brightsill</span></a>
+  <nav id="links" aria-label="Main"><a href="#services">Services</a><a href="#difference">Results</a><a href="#rooms">Checklist</a><a href="#faq">Questions</a><a href="#contact">Contact</a></nav>
+  <a class="navcall" data-call aria-label="Call us" href="tel:"><svg class="ic" aria-hidden="true"><use href="#i-call"/></svg><span data-s="phone"></span></a>
+  <a class="btn" href="#book">Book a clean</a>
+  <button id="menu" aria-expanded="false" aria-controls="links" aria-label="Menu"><i></i><i></i></button>
+</div></header>
+
+<style>
+.hero{position:relative;height:100svh;min-height:620px;max-height:1080px;overflow:hidden;background:#bcd2db;isolation:isolate}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+.dust{position:absolute;inset:0;overflow:hidden;transform:translateX(100%);animation:slide 1.8s .5s var(--io) backwards}
+.dust img{transform:translateX(-100%);animation:hold 1.8s .5s var(--io) backwards}
+.blade{position:absolute;z-index:2;inset:-2% auto -2% 0;width:100%;transform:translateX(103%);animation:slide 1.8s .5s var(--io) backwards;pointer-events:none}
+.blade::before{content:"";position:absolute;inset:0 auto 0 -5px;width:10px;background:#07292f}
+.blade::after{content:"";position:absolute;inset:0 auto 0 5px;width:22px;background:linear-gradient(90deg,#ffdc6e,#ffc928 40%,#d9a100);box-shadow:16px 0 34px rgba(7,41,47,.28)}
+@keyframes hold{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(100%)}}
+.hero .wrap{position:relative;z-index:3;padding-top:clamp(104px,15.5vh,176px);text-align:center}
+.hero h1{font-size:clamp(44px,7.4vw,98px);letter-spacing:-.042em;line-height:.98}
+.hero p{margin:20px auto 28px;font-size:clamp(18px,1.8vw,22px);line-height:1.4;max-width:25em;text-wrap:balance}
+.acts{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+@media(max-width:480px){.acts{display:grid;grid-template-columns:1fr 1fr;gap:10px}.acts .btn{padding:0 12px}.acts .btn:first-child{grid-column:1/-1}}
+@media(max-height:760px) and (min-width:821px){.hero .wrap{padding-top:88px}.hero h1{font-size:clamp(44px,6vw,72px)}.hero p{margin:14px auto 20px}}
+@media(prefers-reduced-motion:reduce){.blade{display:none}}
+</style>
+<main id="top">
+<section class="hero">
+  <picture><source media="(max-aspect-ratio:4/5)" srcset="img/tall.webp"><img src="img/hero.webp" alt="A clean, sunlit living room with a teal sofa, yellow cushions and a tall plant" fetchpriority="high"></picture>
+  <picture class="dust" aria-hidden="true"><source media="(max-aspect-ratio:4/5)" srcset="img/tall-dust.webp"><img src="img/hero-dust.webp" alt=""></picture>
+  <div class="blade" aria-hidden="true"></div>
+  <div class="wrap">
+    <h1>Come home to clean.</h1>
+    <p>House and office cleaning in <span data-s="city">Austin</span>. We bring the supplies, and you see the price before you book.</p>
+    <div class="acts"><a class="btn" href="#book">Get your price</a><a class="btn w" data-call href="tel:"><svg class="ic" aria-hidden="true"><use href="#i-call"/></svg>Call us</a><a class="btn g" data-wa href="https://wa.me/"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>WhatsApp</a></div>
+  </div>
+</section>
+
+<style>
+.top{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:clamp(28px,4vw,48px)}
+.arrows{display:flex;gap:10px}.arrows button,.rail button,[role=tab],.navcall{transition:background-color .15s ease,color .15s ease,transform .1s ease-out}.arrows button{width:50px;height:50px;border:0;border-radius:50%;background:var(--mist);display:grid;place-items:center}@media(hover:hover){.arrows button:hover{background:var(--sky)}}.arrows svg{width:20px}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-inline:max(clamp(18px,4vw,40px),calc((100vw - 1240px)/2 + 40px));scroll-padding-inline:max(clamp(18px,4vw,40px),calc((100vw - 1240px)/2 + 40px))}
+.rail::-webkit-scrollbar{display:none}
+.rail li{position:relative;flex:none;width:min(82vw,390px);height:clamp(500px,66vh,580px);border-radius:26px;overflow:hidden;scroll-snap-align:start;background:var(--sky)}
+.rail li:first-child{width:min(82vw,560px)}
+.rail img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.rail div{position:absolute;inset:0 0 auto;padding:26px 26px 64px;background:linear-gradient(#d3e5ec calc(100% - 64px),rgba(211,229,236,0))}
+.rail h3{font-size:27px;letter-spacing:-.025em}.rail p{margin-top:8px;font-size:16px;line-height:1.42;max-width:27em}
+.rail button{position:absolute;left:20px;right:20px;bottom:20px;display:flex;justify-content:space-between;align-items:center;min-height:54px;padding:0 8px 0 22px;border:0;border-radius:99px;background:#fff;font-weight:620;text-align:left}
+.rail button span{display:grid;place-items:center;min-height:40px;padding:0 18px;border-radius:99px;background:var(--sun);transition:background .2s}.rail button:hover span{background:#ffd658}
+@media(max-width:600px){.top .arrows{display:none}}
+</style>
+<section id="services" class="band">
+  <div class="wrap top"><h2>What needs cleaning?</h2><div class="arrows"><button id="prev" aria-label="Previous services"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 4 6.5 10l6 6"/></svg></button><button id="next" aria-label="More services"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m7.5 4 6 6-6 6"/></svg></button></div></div>
+  <ul class="rail" id="rail" tabindex="0" aria-label="Services">
+    <li><img src="img/hero.webp" alt="" loading="lazy" style="object-position:32% 100%"><div><h3>Standard house clean</h3><p>Floors, dusting, kitchen and bathrooms, once or on a schedule. We send the same cleaner each time whenever we can.</p></div><button data-pick="regular"></button></li>
+    <li><img src="img/k0.webp" alt="" loading="lazy" style="object-position:78% 100%"><div><h3>Kitchen deep clean</h3><p>Grease off the range hood, backsplash, stovetop and cabinets, inside and out.</p></div><button data-pick="kitchen"></button></li>
+    <li><img src="img/bath.webp" alt="" loading="lazy" style="object-position:20% 100%"><div><h3>Bathroom deep clean</h3><p>Hard water stains, grout, glass and faucets, scrubbed and dried.</p></div><button data-pick="bathroom"></button></li>
+    <li><img src="img/sofa.webp" alt="" loading="lazy" style="object-position:34% 100%"><div><h3>Upholstery and rugs</h3><p>Vacuum, shampoo and extraction. Dry enough to sit on in about 4 hours.</p></div><button data-pick="sofa"></button></li>
+    <li><img src="img/empty.webp" alt="" loading="lazy" style="object-position:76% 100%"><div><h3>Move-in or move-out</h3><p>An empty home, cleaned top to bottom before the boxes arrive or the keys go back.</p></div><button data-pick="move"></button></li>
+    <li><img src="img/office.webp" alt="" loading="lazy" style="object-position:22% 100%"><div><h3>Office clean</h3><p>Desks, floors, break room and restrooms, before your team gets in.</p></div><button data-pick="office"></button></li>
+  </ul>
+</section>
+
+<style>
+#difference{background:var(--teal);color:#fff;padding-bottom:0}
+#difference .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px 60px;align-items:end;margin-bottom:clamp(32px,5vw,60px)}
+#difference .lead{color:#cfe3e8}
+.cmp{position:relative;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none;height:clamp(380px,56vw,800px);overflow:hidden;background:#0a3a40}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 60%}
+.cmp .b{clip-path:inset(0 48% 0 0)}.cmp img{pointer-events:none}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;pointer-events:none}
+.cmp i{position:absolute;z-index:2;inset:0 auto 0 0;transform:translateX(52vw);width:8px;margin-left:-4px;background:var(--sun);pointer-events:none}
+.cmp i::after{content:"";position:absolute;top:50%;left:50%;width:62px;height:62px;margin:-31px;border-radius:50%;background:var(--sun) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30' fill='none' stroke='%2307292f' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 9l-6 6 6 6M20 9l6 6-6 6'/%3E%3C/svg%3E") center/30px no-repeat;box-shadow:0 8px 24px rgba(7,41,47,.4);transition:transform .1s ease-out}
+.cmp.grab i::after{transform:scale(.94)}
+.cmp input:focus-visible~i::after{outline:3px solid #fff;outline-offset:3px}
+.cmp span{position:absolute;z-index:2;bottom:20px;padding:8px 16px;border-radius:99px;background:rgba(255,255,255,.94);color:var(--ink);font-size:15px;font-weight:600;pointer-events:none}
+.cmp .l{left:20px}.cmp .r{right:20px}
+@media(max-width:760px){#difference .wrap{grid-template-columns:minmax(0,1fr)}.cmp{height:460px}}
+</style>
+<section id="difference" class="band">
+  <div class="wrap"><h2>Same kitchen, four hours later.</h2><p class="lead">Drag across the photo. Grease, food stains and dusty shelves are all part of a kitchen deep clean, and nothing in the room gets replaced.</p></div>
+  <div class="cmp" id="cmp"><img src="img/k0.webp" alt="The kitchen after cleaning: clear counter, white tiles and a bowl of lemons" loading="lazy"><img class="b" id="before" src="img/k1.webp" alt="The kitchen before cleaning: stacked dishes, greasy tiles and spills on the floor" loading="lazy">
+    <input type="range" id="wipe" min="0" max="100" step=".5" value="52" aria-label="Slide between before and after"><i id="blade"></i><span class="l">Before</span><span class="r">After</span></div>
+</section>
+
+<style>
+.rooms{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);margin-top:clamp(36px,5vw,64px);align-items:start}
+[role=tablist] button{display:block;width:100%;padding:12px 0;border:0;background:none;text-align:left;transform-origin:0 50%;font-size:clamp(26px,2.9vw,38px);font-weight:620;font-stretch:108%;letter-spacing:-.03em;line-height:1.1;color:#5d777e}
+@media(hover:hover){[role=tablist] button:hover{color:var(--ink)}}
+[role=tablist] [aria-selected=true]{color:var(--ink)}[role=tablist] [aria-selected=true] span{box-shadow:inset 0 -.34em var(--sun)}
+.rooms img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:26px;background:var(--sky)}
+.rooms h3{padding-bottom:12px}.rooms ul+h3{margin-top:30px}
+.rooms li{position:relative;padding:9px 0 9px 32px;border-top:1px solid var(--line)}
+.rooms li::before{content:"";position:absolute;left:4px;top:14px;width:13px;height:7px;border:solid var(--teal);border-width:0 0 2.5px 2.5px;transform:rotate(-45deg)}
+@media(max-width:900px){.rooms{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}[role=tablist]{grid-column:1/-1;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1*clamp(18px,4vw,40px));padding:4px clamp(18px,4vw,40px)}
+[role=tablist] button{flex:none;width:auto;min-height:46px;padding:0 20px;border-radius:99px;background:var(--mist);font-size:17px;letter-spacing:-.01em;color:var(--ink)}[role=tablist] [aria-selected=true]{background:var(--sun)}[role=tablist] [aria-selected=true] span{box-shadow:none}}
+@media(max-width:620px){.rooms{grid-template-columns:minmax(0,1fr)}.rooms img{aspect-ratio:4/3}}
+</style>
+<section id="rooms" class="band"><div class="wrap">
+  <h2>A list for every room, so nothing gets missed.</h2>
+  <div class="rooms">
+    <div role="tablist" aria-label="Rooms" id="tabs"></div>
+    <img id="roomimg" src="img/k0.webp" alt="" loading="lazy">
+    <div id="panel" role="tabpanel" aria-live="polite"><h3>On every visit</h3><ul id="every"></ul><h3>Added on a deep clean</h3><ul id="deep"></ul></div>
+  </div>
+</div></section>
+
+<style>
+#book{background:var(--sky)}
+.bk{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(300px,1fr);gap:clamp(28px,5vw,72px);align-items:start;margin-top:clamp(32px,4vw,52px)}
+.bk fieldset+fieldset{margin-top:34px}.bk legend{font-size:21px;font-weight:620;letter-spacing:-.012em;margin-bottom:14px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chips label{position:relative;display:flex;align-items:center;gap:8px;min-height:48px;padding:0 19px;border-radius:99px;background:rgba(255,255,255,.72);font-weight:520;cursor:pointer;transition:background-color .15s ease,transform .1s ease-out}
+@media(hover:hover){.chips label:hover{background:#fff}}.chips input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.chips small{font-size:14px;color:var(--soft)}
+.chips label:has(:checked){background:var(--teal);color:#fff}.chips label:has(:checked) small{color:#cfe3e8}
+.chips label:has(:focus-visible){outline:3px solid var(--ink);outline-offset:2px}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.days label{flex-direction:column;justify-content:center;gap:0;height:76px;padding:0;border-radius:18px;font-size:22px;line-height:1.15}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}.fields .full{grid-column:1/-1}
+.fields label{display:block;font-size:15px;font-weight:560}
+.fields input{display:block;width:100%;height:54px;margin-top:6px;padding:0 18px;border:2px solid transparent;border-radius:16px;background:#fff;font-size:17px}
+.fields input:focus{outline:0;border-color:var(--teal);box-shadow:none}.fields input[aria-invalid=true]{border-color:#b3261e}
+.err{display:block;min-height:0;font-size:14px;color:#8c1d18;font-weight:560;margin-top:4px}
+.bill{position:sticky;top:84px;background:#fff;border-radius:26px;padding:28px}
+.bill dl{margin:16px 0}.bill dl div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line)}.bill dd{font-variant-numeric:tabular-nums;white-space:nowrap}
+.sum{display:flex;justify-content:space-between;align-items:baseline;font-weight:620}.sum b{font-size:52px;font-weight:660;font-stretch:106%;letter-spacing:-.025em;line-height:1.1;font-variant-numeric:tabular-nums}
+.bill .when{color:var(--soft);font-size:16px}.bill .btn{width:100%;margin-top:18px}.bill .note{margin-top:14px;font-size:14px;color:var(--soft);text-align:center}
+#done h3{font-size:27px;letter-spacing:-.025em}#done pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:16px;background:var(--mist);border-radius:16px;padding:16px 18px;margin:16px 0 0}
+#done .btn+.btn{margin-top:10px}.link{display:block;margin:14px auto 0;padding:10px;border:0;background:none;text-decoration:underline;text-underline-offset:4px}
+[hidden]{display:none!important}
+@media(max-width:900px){.bk{grid-template-columns:minmax(0,1fr)}.bill{position:static}}
+@media(max-width:480px){.days{grid-template-columns:repeat(4,minmax(0,1fr))}.days label:nth-child(n+5){display:none}.fields{grid-template-columns:1fr}.bill{padding:24px 20px}.chips label{padding:0 16px}}
+</style>
+<section id="book" class="band"><div class="wrap">
+  <h2>See your price, then pick a time.</h2>
+  <form class="bk" id="form" novalidate>
+    <div>
+      <fieldset><legend>What would you like cleaned?</legend><div class="chips" id="f-service"></div></fieldset>
+      <fieldset><legend id="ask">How big is your home?</legend><div class="chips" id="f-size"></div></fieldset>
+      <fieldset id="rep"><legend>How often?</legend><div class="chips" id="f-repeat"></div></fieldset>
+      <fieldset><legend>Anything extra?</legend><div class="chips" id="f-extra"></div></fieldset>
+      <fieldset><legend>When should we come?</legend><div class="chips days" id="f-day"></div><div class="chips" id="f-slot"></div></fieldset>
+      <fieldset><legend>Where should we go?</legend><div class="fields">
+        <label>Your name<input id="name" autocomplete="name"><span class="err" id="name-e"></span></label>
+        <label>Phone number<input id="phone" type="tel" inputmode="tel" autocomplete="tel"><span class="err" id="phone-e"></span></label>
+        <label class="full">Street address or ZIP code<input id="area" autocomplete="street-address" list="arealist"><span class="err" id="area-e"></span></label><datalist id="arealist"></datalist>
+      </div></fieldset>
+    </div>
+    <aside class="bill" id="bill">
+      <div id="quote"><h3>Your clean</h3><dl id="lines"></dl><div class="sum"><span id="per">Total</span><b id="total"></b></div><p class="when" id="when"></p><button class="btn">Review booking</button><p class="note">Pay after the clean, by card or cash.</p><p class="note">Rather book by phone? <a data-tel data-call href="tel:"></a></p></div>
+      <div id="done" hidden tabindex="-1"><h3>Ready to send</h3><p>Send us this request and we will confirm your cleaner and time.</p><pre id="msg"></pre><a class="btn g" id="wa" href="https://wa.me/"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Send on WhatsApp</a><button type="button" class="btn t" id="copy">Copy request</button><button type="button" class="link" id="edit">Change something</button></div>
+    </aside>
+  </form>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(40px,6vw,76px)}
+.steps li{position:relative;padding:34px 28px 0 0;border-top:6px solid var(--sky)}
+.steps li::before{content:"";position:absolute;top:-15px;left:0;width:24px;height:24px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 6px #fff}
+.steps li:last-child::before{background:var(--sun)}
+.steps p{margin-top:8px;color:var(--soft)}
+@media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr);margin-left:12px}.steps li{border-top:0;border-left:6px solid var(--sky);padding:0 0 34px 32px}.steps li:last-child{border-color:transparent;padding-bottom:0}.steps li::before{top:0;left:-15px}}
+</style>
+<section class="band"><div class="wrap">
+  <h2>What happens on the day</h2>
+  <ol class="steps">
+    <li><h3>We text on the way</h3><p>You get your cleaner's name and arrival time, so there is no waiting around.</p></li>
+    <li><h3>A quick walk-through</h3><p>Show us the problem spots and anything to leave alone. It takes about five minutes.</p></li>
+    <li><h3>We clean from the list</h3><p>Vacuum, cloths and cleaning products all come with us. Stay in or go out.</p></li>
+    <li><h3>You check, then pay</h3><p>Walk through with your cleaner. Pay once you are happy with every room.</p></li>
+  </ol>
+</div></section>
+
+<style>
+.promise{position:relative;display:flex;min-height:min(56.25vw,92vh);overflow:hidden;background:#1c2b35;color:#fff}
+.promise img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 100%}
+.promise::before{content:"";position:absolute;z-index:1;inset:0 0 30%;background:linear-gradient(rgba(16,28,37,.88) 45%,rgba(16,28,37,0))}
+.promise .wrap{z-index:2;position:relative;width:100%;padding-block:clamp(64px,8vw,120px) 0;text-align:center}
+.promise h2{font-size:clamp(38px,5.6vw,80px);letter-spacing:-.04em}
+.promise p{margin:18px auto 0;font-size:clamp(18px,1.7vw,21px);max-width:31em;color:#dfe9ec;text-wrap:balance}
+@media(max-width:760px){.promise{min-height:680px}.promise img{object-position:76% 100%}}
+</style>
+<section class="promise"><img src="img/dusk.webp" alt="The same living room in the evening, tidy, with the lamp on" loading="lazy"><div class="wrap"><h2>Missed a spot? We come back and clean it free.</h2><p>Tell us within 24 hours and send a photo if you can. We will book the first slot that suits you.</p></div></section>
+
+<style>
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:32px clamp(32px,6vw,100px)}
+details{border-bottom:1px solid var(--line)}details:first-child{border-top:1px solid var(--line)}
+summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:21px 0;font-size:20px;font-weight:600;letter-spacing:-.012em;line-height:1.25;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:18px;height:18px;background:linear-gradient(var(--teal),var(--teal)) center/18px 2.5px no-repeat,linear-gradient(var(--teal),var(--teal)) center/2.5px 18px no-repeat;transition:transform .25s var(--out)}
+details[open] summary::after{transform:rotate(45deg)}details[open] p{animation:show .25s var(--out)}@keyframes show{from{opacity:0;transform:translateY(-6px)}}#done:not([hidden]){animation:pop .25s var(--out)}@keyframes pop{from{opacity:0;transform:scale(.97)}}details p{padding:0 40px 24px 0;color:var(--soft);max-width:38em}
+@media(max-width:820px){.faq{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="faq" class="band"><div class="wrap faq">
+  <h2>Before you book</h2>
+  <div>
+    <details open><summary>Do I need to be at home?</summary><p>Only to let us in and to check the work at the end. If you will be out, share a door code or leave a key with someone you trust.</p></details>
+    <details><summary>What do you bring?</summary><p>Everything: vacuum, mop, cloths and cleaning products. We only need water and an outlet.</p></details>
+    <details><summary>Are the products safe for children and pets?</summary><p>Tell us when you book and we will use mild, low-smell products. Keep children and pets out of a room until its floor is dry.</p></details>
+    <details><summary>What if I need to reschedule or cancel?</summary><p>Message us up to 24 hours before your visit and there is no charge.</p></details>
+    <details><summary>What if something gets damaged?</summary><p>Tell your cleaner or call us the same day. We will look at it with you and put it right.</p></details>
+    <details><summary>Can I stop a weekly plan?</summary><p>Yes, at any time. There is no contract, and you pay visit by visit.</p></details>
+  </div>
+</div></section>
+
+<style>
+#contact{background:var(--teal);color:#fff}
+.ct{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px clamp(32px,6vw,100px)}
+.ct .big{display:inline-block;margin-top:26px;font-size:clamp(26px,3.6vw,42px);font-weight:600;font-stretch:106%;letter-spacing:-.015em;word-spacing:.08em;text-decoration-color:var(--sun);text-decoration-thickness:3px;text-underline-offset:8px}
+.ct p{margin-top:18px;color:#cfe3e8}.two{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.ct .g{background:#fff;color:#0f6438;--dot:#fff}.ct .g:hover{background:var(--mist)}
+#zipf{margin-bottom:34px}#zipf div{display:flex;gap:10px;margin-top:14px}#zipf input{flex:1;height:54px;padding:0 20px;border:0;border-radius:99px;background:#fff;color:var(--ink);font-size:18px}#zipf output{display:block;min-height:26px;margin-top:12px}
+.ct ul{display:flex;flex-wrap:wrap;gap:8px 9px;margin-top:18px}.ct li{padding:9px 17px;border-radius:99px;background:#17606a}
+footer{background:var(--teal);color:#cfe3e8;font-size:15px;padding-bottom:36px}
+footer .wrap>div{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;padding-top:28px;border-top:1px solid #2b6c75}
+footer .logo{color:#fff}footer .logo rect{fill:#fff}footer p{max-width:60ch}
+.bar{display:none}
+.dock.off{opacity:0;visibility:hidden}.dock{transition:opacity .2s ease,visibility .2s;position:fixed;z-index:14;right:22px;bottom:22px;display:grid;gap:10px;justify-items:end}
+.dock a{display:flex;align-items:center;height:56px;padding:0 17px;border-radius:99px;background:#fff;color:var(--teal);font-size:16px;font-weight:620;text-decoration:none;white-space:nowrap;box-shadow:0 10px 30px -8px rgba(7,41,47,.45)}.dock .g{--dot:#147a45;background:#147a45;color:#fff}.dock .ic{width:22px;height:22px}
+.dock a{position:relative;width:56px;transition:transform .1s ease-out}
+.dock span{position:absolute;right:66px;padding:9px 15px;border-radius:12px;background:var(--ink);color:#fff;font-size:15px;opacity:0;transform:scale(.97);transform-origin:100% 50%;pointer-events:none;transition:opacity .125s ease-out,transform .125s ease-out}
+.dock a:focus-visible span{opacity:1;transform:none;transition:none}@media(hover:hover) and (pointer:fine){.dock a:hover span{opacity:1;transform:none}}
+@media(max-width:820px){.ct{grid-template-columns:minmax(0,1fr)}
+.bar{position:fixed;z-index:15;inset:auto 0 0;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.94);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 -10px 30px -14px rgba(7,41,47,.3);transform:translateY(110%);visibility:hidden;transition:transform .22s var(--out),visibility .22s}
+.bar.on{transform:none;visibility:visible;transition:transform .4s var(--drawer)}.bar .btn{flex:1;padding:0 8px;font-size:16px;min-height:48px;gap:7px}.bar .btn.g{flex:1.25}.bar .btn.w{background:var(--mist)}.dock{display:none}footer{padding-bottom:110px}.nav .btn{display:none}.navcall{justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--mist)}.navcall span{display:none}}
+</style>
+<section id="contact" class="band"><div class="wrap ct">
+  <div><h2>Rather talk to someone?</h2><a class="big" data-tel data-call href="tel:"></a><p><span data-s="hours"></span><br><a data-mail href="mailto:"></a></p><p data-cred hidden></p><div class="two"><a class="btn" data-call href="tel:"><svg class="ic" aria-hidden="true"><use href="#i-call"/></svg>Call now</a><a class="btn g" data-wa href="https://wa.me/"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>WhatsApp</a></div></div>
+  <div><form id="zipf" novalidate><label for="zip"><h3>Do we clean near you?</h3></label><div><input id="zip" inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="ZIP code"><button class="btn">Check</button></div><output id="zipout" for="zip"></output></form><h3>Where we clean</h3><ul id="areas"></ul><p>Not on the list? Call us. We are often a few streets away.</p></div>
+</div></section>
+</main>
+<footer><div class="wrap"><div><a class="logo" href="#top"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="1" width="20" height="20" rx="4"/><path d="M3 15 17 1h2a4 4 0 0 1 4 4v1L8 21H7a4 4 0 0 1-4-4z" fill="#ffc928"/><rect y="22" width="26" height="4" rx="2"/></svg><span data-s="name">Brightsill</span></a><p>Sample website. The business name, prices, policies and contact details are examples, ready to be replaced with yours.</p></div></div></footer>
+<div class="bar" id="bar"><a class="btn w" data-call href="tel:"><svg class="ic" aria-hidden="true"><use href="#i-call"/></svg>Call</a><a class="btn g" data-wa href="https://wa.me/"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>WhatsApp</a><a class="btn" href="#book">Book</a></div>
+<div class="dock"><a data-call href="tel:" aria-label="Call us"><svg class="ic" aria-hidden="true"><use href="#i-call"/></svg><span data-s="phone"></span></a><a class="g" data-wa href="https://wa.me/" aria-label="Message us on WhatsApp"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span>WhatsApp</span></a></div>
+
+<script src="config.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),all=q=>document.querySelectorAll(q),C=SITE;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";"),money=n=>C.currency+Math.round(n).toLocaleString(C.locale);
+const waLink=t=>"https://wa.me/"+C.whatsapp+(t?"?text="+encodeURIComponent(t):"");
+
+// Business details from config.js
+all("[data-s]").forEach(e=>e.textContent=C[e.dataset.s]);
+all("[data-tel]").forEach(e=>{e.textContent=C.phone;});
+all("[data-call]").forEach(e=>e.href="tel:"+(C.phone.trim()[0]==="+"?"":"+1")+C.phone.replace(/[^+\d]/g,""));
+all("[data-cred]").forEach(e=>{e.textContent=C.credentials;e.hidden=!C.credentials});
+all("[data-mail]").forEach(e=>{e.textContent=C.email;e.href="mailto:"+C.email});
+all("[data-wa]").forEach(e=>e.href=waLink("Hi "+C.name+", I would like to book a clean."));
+$("areas").innerHTML=C.areas.map(a=>`<li>${esc(a)}</li>`).join("");
+$("arealist").innerHTML=C.areas.map(a=>`<option value="${esc(a+", "+C.city)}">`).join("");
+
+// ZIP code check
+$("zipf").onsubmit=e=>{e.preventDefault();const z=$("zip").value.trim(),o=$("zipout");if(!/^\d{5}$/.test(z)){o.textContent="Enter a 5-digit ZIP code.";$("zip").focus();return}
+  if(C.zips.includes(z)){o.innerHTML=`Yes, we clean in ${z}. <a href="#book">Book a clean</a>`;if(!S.area){S.area=$("area").value=z}}else o.textContent=`${z} is not on our regular route. Call us and we will tell you if we can make it.`};
+
+// Menu
+const menu=o=>{$("links").classList.toggle("on",o);$("menu").setAttribute("aria-expanded",o)};
+$("menu").onclick=()=>menu($("menu").getAttribute("aria-expanded")!=="true");
+$("links").onclick=e=>e.target.closest("a")&&menu(false);
+addEventListener("keydown",e=>e.key==="Escape"&&menu(false));
+
+const fade=e=>calm.matches?0:e.animate([{opacity:.3,filter:"blur(2px)"},{opacity:1,filter:"blur(0)"}],{duration:200,easing:"ease"});
+let booted=0;
+// Services rail
+const rail=$("rail"),go=d=>rail.scrollBy({left:d*408,behavior:"smooth"});
+$("prev").onclick=()=>go(-1);$("next").onclick=()=>go(1);
+rail.onkeydown=e=>{if(e.target===rail&&/Arrow(Left|Right)/.test(e.key)){e.preventDefault();go(e.key==="ArrowLeft"?-1:1)}};
+
+// Before and after
+// The blade follows the finger 1:1, resists past the edges, and glides to rest on release
+const cmp=$("cmp"),calm=matchMedia("(prefers-reduced-motion:reduce)");let x=.52,v=0,goal=.52,held=null,raf=0,last=0,trail=[];
+const put=()=>{const w=cmp.clientWidth,p=Math.max(0,Math.min(1,x));$("before").style.clipPath=`inset(0 ${(1-p)*100}% 0 0)`;$("blade").style.transform=`translateX(${x*w}px)`};
+const step=t=>{let dt=Math.min(.032,(t-last)/1000||.016);last=t;const k=(2*Math.PI/.4)**2,c=2*Math.sqrt(k);for(let n=0;n<4;n++){v+=(k*(goal-x)-c*v)*dt/4;x+=v*dt/4}
+  if(Math.abs(goal-x)<.0005&&Math.abs(v)<.002){x=goal;v=0;raf=0;put()}else{put();raf=requestAnimationFrame(step)}};
+const to=(g,vel=v)=>{goal=Math.max(.03,Math.min(.97,g));$("wipe").value=goal*100;if(calm.matches){x=goal;v=0;put();return}v=vel;if(!raf){last=performance.now();raf=requestAnimationFrame(step)}};
+const at=e=>{const b=cmp.getBoundingClientRect();return(e.clientX-b.left)/b.width};
+cmp.onpointerdown=e=>{if(held||e.button)return;const p=at(e);cancelAnimationFrame(raf);raf=0;held={id:e.pointerId,off:x-p,p,moved:0};trail=[[e.timeStamp,p]];cmp.classList.add("grab");cmp.setPointerCapture(e.pointerId)};
+cmp.onpointermove=e=>{if(!held||e.pointerId!==held.id)return;const p=at(e),w=cmp.clientWidth;if(!held.moved){if(Math.abs(p-held.p)*w<6)return;held.moved=1;if(Math.abs(held.off)*w>60)held.off*=.999}
+  held.off*=Math.abs(held.off)*w>40?.9:1;let q=p+held.off;const over=q<0?q:q>1?q-1:0;if(over)q=(q<0?0:1)+over*.55/(1+.55*Math.abs(over))*.4;x=q;v=0;put();trail.push([e.timeStamp,p]);trail=trail.filter(a=>e.timeStamp-a[0]<90)};
+const drop=e=>{if(!held||e.pointerId!==held.id)return;const m=held.moved;held=null;cmp.classList.remove("grab");if(e.type==="pointercancel")return to(x,0);if(!m)return to(at(e),0);
+  const a=trail[0],b=trail[trail.length-1],vel=b[0]>a[0]&&e.timeStamp-b[0]<60?(b[1]-a[1])/(b[0]-a[0])*1000:0;to(x+vel*.099,vel)};
+cmp.onpointerup=cmp.onpointercancel=drop;
+$("wipe").oninput=e=>{x=goal=e.target.value/100;v=0;put()};new ResizeObserver(put).observe(cmp);put();
+
+// Rooms
+const ROOMS=[
+["Kitchen","k0.webp","70% 50%",["Counters, sink and stovetop wiped","Cabinet fronts and handles","Outside of fridge and oven","Floor swept and mopped"],["Range hood and filter degreased","Backsplash and grout scrubbed","Inside cabinets, once emptied","Behind and under appliances"]],
+["Bathroom","bath.webp","18% 50%",["Toilet, sink, tub and shower","Mirror and faucets polished","Trash emptied","Floor scrubbed and dried"],["Hard water stains removed","Tile grout scrubbed","Exhaust fan and drain covers","Inside vanity, once emptied"]],
+["Living room","hero.webp","36% 50%",["Surfaces and shelves dusted","Sofa and cushions vacuumed","Light switches and doorknobs","Floor vacuumed and mopped"],["Ceiling fans and lights","Under and behind furniture","Window glass and tracks","Baseboards and door frames"]],
+["Home office","office.webp","14% 50%",["Desks and screens dusted","Chairs wiped or vacuumed","Trash emptied","Floor vacuumed and mopped"],["Keyboards and cables dusted","Shelves cleared and wiped","Window glass and tracks","Chair upholstery shampooed"]]];
+$("tabs").innerHTML=ROOMS.map((r,i)=>`<button type="button" role="tab" id="tab${i}" aria-controls="panel"><span>${r[0]}</span></button>`).join("");
+const room=i=>{const r=ROOMS[i],li=a=>a.map(t=>`<li>${t}</li>`).join("");all("[role=tab]").forEach((b,j)=>{b.setAttribute("aria-selected",i===j);b.tabIndex=i===j?0:-1});$("roomimg").src="img/"+r[1];$("roomimg").alt=r[0]+" after cleaning";$("roomimg").style.objectPosition=r[2];$("every").innerHTML=li(r[3]);$("deep").innerHTML=li(r[4]);$("panel").setAttribute("aria-labelledby","tab"+i)};
+$("tabs").onclick=e=>{const b=e.target.closest("button");if(b&&b.ariaSelected!=="true"){room(+b.id.slice(3));fade($("roomimg"));fade($("panel"))}};
+$("tabs").onkeydown=e=>{const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();const n=(+document.activeElement.id.slice(3)+d+ROOMS.length)%ROOMS.length;room(n);$("tab"+n).focus()}};
+room(0);
+
+// Booking
+all("[data-pick]").forEach(b=>{const s=C.services[b.dataset.pick];b.innerHTML=`From ${money(s.options[0][1])}<span>Choose</span>`;b.setAttribute("aria-label",`Choose ${s.name}, from ${money(s.options[0][1])}`)});
+const DAYS=[];for(let i=1;DAYS.length<7&&i<60;i++){const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()+i);if(!C.closedDays.includes(d.getDay()))DAYS.push(d)}
+const f=(d,o)=>d.toLocaleDateString(C.locale,o);
+let S={service:"regular",size:1,repeat:0,extra:[],day:0,slot:0,name:"",phone:"",area:"",done:false};
+const chips=(id,items,on,type="radio")=>$("f-"+id).innerHTML=items.map(([v,t,s],i)=>`<label><input type="${type}" name="${id}" id="${id}-${i}" value="${v}" ${on(v)?"checked":""}><span>${esc(t)}</span>${s?`<small>${esc(s)}</small>`:""}</label>`).join("");
+const pick=k=>{S.service=k;S.size=Math.min(S.size,C.services[k].options.length-1);if(!C.services[k].repeat)S.repeat=0};
+function price(){const s=C.services[S.service],o=s.options[S.size],L=[[`${s.name}, ${o[0]}`,o[1]]];const off=C.repeats[S.repeat];if(off[1])L.push([`${off[0]} discount, ${off[1]}%`,-Math.round(o[1]*off[1]/100)]);S.extra.forEach(i=>L.push(C.extras[i]));return{L,t:L.reduce((a,l)=>a+l[1],0)}}
+function text(){const p=price(),d=DAYS[S.day];return `Booking request for ${C.name}\n${p.L.map(l=>l[0]).filter(t=>!/discount/.test(t)).join("\n")}\n${C.repeats[S.repeat][0]}, ${money(p.t)}${S.repeat?" a visit":""}\n${f(d,{weekday:"long",day:"numeric",month:"long"})}, ${C.slots[S.slot]}\n${S.name}, ${S.phone}\n${S.area}`}
+function draw(){
+  const s=C.services[S.service];
+  chips("service",Object.entries(C.services).map(([k,v])=>[k,v.name]),v=>v===S.service);
+  $("ask").textContent=s.ask;chips("size",s.options.map((o,i)=>[i,o[0]]),v=>v===S.size);
+  $("rep").hidden=!s.repeat;chips("repeat",C.repeats.map((r,i)=>[i,r[0],r[1]?`${r[1]}% off`:""]),v=>v===S.repeat);
+  chips("extra",C.extras.map((x,i)=>[i,x[0],"+"+money(x[1])]),v=>S.extra.includes(v),"checkbox");
+  chips("day",DAYS.map((d,i)=>[i,f(d,{day:"numeric"}),f(d,{weekday:"short"})]),v=>v===S.day);
+  chips("slot",C.slots.map((t,i)=>[i,t]),v=>v===S.slot);bill()}
+function bill(){const p=price();
+  $("lines").innerHTML=p.L.map(l=>`<div><dt>${esc(l[0])}</dt><dd>${l[1]<0?"−":""}${money(Math.abs(l[1]))}</dd></div>`).join("");
+  $("per").textContent=S.repeat?"Each visit":"Total";if($("total").textContent!==money(p.t)){$("total").textContent=money(p.t);booted&&fade($("total"))}
+  $("when").textContent=f(DAYS[S.day],{weekday:"long",day:"numeric",month:"long"})+", "+C.slots[S.slot];
+  $("quote").hidden=S.done;$("done").hidden=!S.done;if(S.done){$("msg").textContent=text();$("wa").href=waLink(text())}}
+const RULES={name:[v=>v.trim().length>1,"Enter your name"],phone:[v=>v.replace(/\D/g,"").length>=10,"Enter a 10-digit phone number"],area:[v=>v.trim().length>2,"Enter your address or ZIP code"]};
+const check=k=>{const ok=RULES[k][0](S[k]);$(k).setAttribute("aria-invalid",!ok);$(k).setAttribute("aria-describedby",k+"-e");$(k+"-e").textContent=ok?"":RULES[k][1];return ok};
+$("form").addEventListener("change",e=>{const t=e.target,n=t.name;if(!n)return;const v=+t.value;
+  if(n==="service")pick(t.value);else if(n==="extra")S.extra=t.checked?[...S.extra,v].sort():S.extra.filter(x=>x!==v);else S[n]=v;
+  S.done=false;if(n==="service"){draw();$(t.id).focus()}else bill()});
+$("form").addEventListener("input",e=>{if(e.target.id in RULES){S[e.target.id]=e.target.value;if($(e.target.id).getAttribute("aria-invalid")==="true")check(e.target.id);if(S.done){S.done=false;bill()}}});
+$("form").onsubmit=e=>{e.preventDefault();const bad=Object.keys(RULES).filter(k=>!check(k));if(bad.length){$(bad[0]).focus();return}S.done=true;bill();$("done").focus({preventScroll:true});$("bill").scrollIntoView({block:"center"})};
+$("edit").onclick=()=>{S.done=false;bill()};
+$("copy").onclick=async()=>{let ok=1;try{await navigator.clipboard.writeText(text())}catch(_){ok=0;getSelection().selectAllChildren($("msg"))}$("copy").textContent=ok?"Copied":"Text selected, copy it now";setTimeout(()=>$("copy").textContent="Copy request",2200)};
+all("[data-pick]").forEach(b=>b.onclick=()=>{pick(b.dataset.pick);S.done=false;draw();$("book").scrollIntoView()});
+
+// Phone booking bar: shown after the hero, hidden while the form is on screen
+const seen={},bar=()=>{$("bar").classList.toggle("on",!seen.hero&&!seen.book);document.querySelector(".dock").classList.toggle("off",!!(seen.book||seen.contact))},io=new IntersectionObserver(es=>{es.forEach(e=>seen[e.target.id||"hero"]=e.isIntersecting);bar()});
+io.observe(document.querySelector(".hero"));io.observe($("book"));io.observe($("contact"));
+
+const start=d=>{if(d&&d.service in C.services)S={...S,...d};Object.keys(RULES).forEach(k=>$(k).value=S[k]);draw()};
+const hot=window.claude?.hot;draw();hot?.snapshot?.(()=>S);hot?.ready&&hot.ready(start);booted=1;
+}
+</script>
+</body>
+</html>
