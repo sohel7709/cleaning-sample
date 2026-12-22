@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Brightsill home cleaning</title>
-<meta name="claude:search" content="Sample website for a home and office cleaning company. Visitors browse services, drag a before and after kitchen photo, see what is cleaned in each room, work out a price, check a ZIP code, call, message on WhatsApp or put together a booking request. Sunlit and evening room photos in teal, sky blue and yellow. Also: cleaning service landing page, maid service site template for a US local business.">
+<meta name="claude:search" content="Sample website for a home and office cleaning company. Visitors browse services, drag a before and after kitchen photo, read a room checklist, and answer one booking question at a time to get a price and a request to send on WhatsApp. Sunlit and evening room photos in teal, sky blue and yellow. Also: cleaning service landing page, maid service site template for a US local business.">
 <meta name="description" content="House and office cleaning. See your price, call, or book online.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect x='3' y='1' width='20' height='20' rx='4' fill='%230b4a52'/%3E%3Cpath d='M3 15 17 1h2a4 4 0 0 1 4 4v1L8 21H7a4 4 0 0 1-4-4z' fill='%23ffc928'/%3E%3Crect y='22' width='26' height='4' rx='2' fill='%230b4a52'/%3E%3C/svg%3E">
 <style>
@@ -21,13 +21,13 @@ img{display:block;max-width:100%}a{color:inherit}button,input{font:inherit;color
 .wrap{max-width:1240px;margin-inline:auto;padding-inline:clamp(18px,4vw,40px)}
 .band{padding-block:clamp(72px,10vw,136px)}
 .lead{font-size:clamp(18px,1.7vw,21px);line-height:1.45;color:var(--soft);max-width:34em;text-wrap:pretty}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border:0;border-radius:99px;background:var(--sun);color:var(--ink);font-weight:620;text-decoration:none;transition:background-color .15s ease,transform .1s ease-out}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border:0;border-radius:10px;background:var(--sun);color:var(--ink);font-weight:620;text-decoration:none;transition:background-color .15s ease,transform .1s ease-out}
 .btn:hover{background:#ffd658}.btn:active{transform:scale(.97)}.btn.w{background:var(--white)}.btn.w:hover{background:var(--mist)}.btn.t{background:var(--teal);color:#fff}.btn.t:hover{background:#0f5d67}
 :focus-visible{outline:3px solid var(--sun);outline-offset:3px;box-shadow:0 0 0 3px var(--ink)}
 .ic{flex:none;width:20px;height:20px}.btn{gap:10px}.btn.g{background:#147a45;color:#fff}.btn.g:hover{background:#0f6438}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media(hover:none){.btn:hover{background:var(--sun)}.btn.g:hover{background:#147a45}.btn.w:hover{background:#fff}}
-.chips label:active,.rail button:active,.arrows button:active,.dock a:active,.navcall:active,[role=tab]:active{transform:scale(.97)}
+.dock a:active,.navcall:active{transform:scale(.97)}
 @media(prefers-reduced-transparency:reduce){.nav,.bar{background:#fff!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition-property:opacity,color,background-color!important}}
 </style>
@@ -90,29 +90,41 @@ img{display:block;max-width:100%}a{color:inherit}button,input{font:inherit;color
 </section>
 
 <style>
-.top{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:clamp(28px,4vw,48px)}
-.arrows{display:flex;gap:10px}.arrows button,.rail button,[role=tab],.navcall{transition:background-color .15s ease,color .15s ease,transform .1s ease-out}.arrows button{width:50px;height:50px;border:0;border-radius:50%;background:var(--mist);display:grid;place-items:center}@media(hover:hover){.arrows button:hover{background:var(--sky)}}.arrows svg{width:20px}
-.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-inline:max(clamp(18px,4vw,40px),calc((100vw - 1240px)/2 + 40px));scroll-padding-inline:max(clamp(18px,4vw,40px),calc((100vw - 1240px)/2 + 40px))}
+#services{padding-block:clamp(56px,7vw,96px)}.head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:clamp(24px,3vw,40px)}
+.ctl{display:flex;gap:8px}.ctl button{flex:none;width:48px;height:48px;border:0;border-radius:10px;background:var(--mist);display:grid;place-items:center;transition:background-color .15s ease,transform .1s ease-out}.ctl button:active{transform:scale(.95)}.ctl svg{width:20px}
+.rail{--g:max(clamp(18px,4vw,40px),calc((100vw - 1240px)/2 + 40px));display:flex;gap:clamp(12px,1.6vw,24px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-inline:var(--g);scroll-padding-inline:var(--g)}
 .rail::-webkit-scrollbar{display:none}
-.rail li{position:relative;flex:none;width:min(82vw,390px);height:clamp(500px,66vh,580px);border-radius:26px;overflow:hidden;scroll-snap-align:start;background:var(--sky)}
-.rail li:first-child{width:min(82vw,560px)}
-.rail img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.rail div{position:absolute;inset:0 0 auto;padding:26px 26px 64px;background:linear-gradient(#d3e5ec calc(100% - 64px),rgba(211,229,236,0))}
-.rail h3{font-size:27px;letter-spacing:-.025em}.rail p{margin-top:8px;font-size:16px;line-height:1.42;max-width:27em}
-.rail button{position:absolute;left:20px;right:20px;bottom:20px;display:flex;justify-content:space-between;align-items:center;min-height:54px;padding:0 8px 0 22px;border:0;border-radius:99px;background:#fff;font-weight:620;text-align:left}
-.rail button span{display:grid;place-items:center;min-height:40px;padding:0 18px;border-radius:99px;background:var(--sun);transition:background .2s}.rail button:hover span{background:#ffd658}
-@media(max-width:600px){.top .arrows{display:none}}
+.rail li{flex:none;width:min(84vw,980px);scroll-snap-align:start}
+.rail .ph{overflow:hidden;height:clamp(300px,50vh,540px);background:var(--sky)}
+.rail img{width:100%;height:100%;object-fit:cover}
+.cap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) auto;gap:8px 32px;align-items:start;padding-top:20px;opacity:.28;transition:opacity .4s ease}
+.rail .on .cap{opacity:1}
+.cap h3{font-size:clamp(25px,2.6vw,34px);font-stretch:108%;letter-spacing:-.03em;line-height:1.08}
+.cap p{color:var(--soft);max-width:30em}
+.cap button{display:block;min-height:48px;padding:0;border:0;background:none;font-weight:620;text-align:right;line-height:1.3}
+.cap button span{display:block;text-decoration:underline;text-decoration-color:var(--sun);text-decoration-thickness:3px;text-underline-offset:6px}
+.idx{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(6px,1.2vw,18px);margin-top:36px}
+.idx button{position:relative;min-height:46px;padding:13px 0 0;border:0;background:none;text-align:left;font-size:15px;line-height:1.25;color:var(--soft);transition:color .2s ease}
+.idx button::before,.idx i{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--line)}
+.idx i{background:var(--teal);transform:scaleX(0);transform-origin:0 50%}
+.idx [aria-current=true]{color:var(--ink);font-weight:620}
+.idx [aria-current=true] i{animation:run 5s linear forwards}
+.svc.hold .idx i{animation-play-state:paused!important}
+@keyframes run{to{transform:scaleX(1)}}
+@media(max-width:760px){.cap{grid-template-columns:minmax(0,1fr) auto}.cap p{grid-column:1/-1;grid-row:2}.idx span{display:none}.idx{margin-top:22px}.idx button{min-height:44px}.rail .ph{height:clamp(300px,48vh,420px)}}
+@media(prefers-reduced-motion:reduce){.idx [aria-current=true] i{transform:none}#play{display:none}}
 </style>
-<section id="services" class="band">
-  <div class="wrap top"><h2>What needs cleaning?</h2><div class="arrows"><button id="prev" aria-label="Previous services"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 4 6.5 10l6 6"/></svg></button><button id="next" aria-label="More services"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m7.5 4 6 6-6 6"/></svg></button></div></div>
+<section id="services" class="band svc hold">
+  <div class="wrap head"><h2>What needs cleaning?</h2><div class="ctl"><button id="play" aria-label="Pause the slideshow"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M5 4h3.500v12H5zM11.5 4H15v12h-3.500z"/></svg></button><button id="prev" aria-label="Previous service"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 4 6.5 10l6 6"/></svg></button><button id="next" aria-label="Next service"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m7.5 4 6 6-6 6"/></svg></button></div></div>
   <ul class="rail" id="rail" tabindex="0" aria-label="Services">
-    <li><img src="img/hero.webp" alt="" loading="lazy" style="object-position:32% 100%"><div><h3>Standard house clean</h3><p>Floors, dusting, kitchen and bathrooms, once or on a schedule. We send the same cleaner each time whenever we can.</p></div><button data-pick="regular"></button></li>
-    <li><img src="img/k0.webp" alt="" loading="lazy" style="object-position:78% 100%"><div><h3>Kitchen deep clean</h3><p>Grease off the range hood, backsplash, stovetop and cabinets, inside and out.</p></div><button data-pick="kitchen"></button></li>
-    <li><img src="img/bath.webp" alt="" loading="lazy" style="object-position:20% 100%"><div><h3>Bathroom deep clean</h3><p>Hard water stains, grout, glass and faucets, scrubbed and dried.</p></div><button data-pick="bathroom"></button></li>
-    <li><img src="img/sofa.webp" alt="" loading="lazy" style="object-position:34% 100%"><div><h3>Upholstery and rugs</h3><p>Vacuum, shampoo and extraction. Dry enough to sit on in about 4 hours.</p></div><button data-pick="sofa"></button></li>
-    <li><img src="img/empty.webp" alt="" loading="lazy" style="object-position:76% 100%"><div><h3>Move-in or move-out</h3><p>An empty home, cleaned top to bottom before the boxes arrive or the keys go back.</p></div><button data-pick="move"></button></li>
-    <li><img src="img/office.webp" alt="" loading="lazy" style="object-position:22% 100%"><div><h3>Office clean</h3><p>Desks, floors, break room and restrooms, before your team gets in.</p></div><button data-pick="office"></button></li>
+    <li><div class="ph"><img src="img/hero.webp" alt="" loading="lazy" style="object-position:50% 100%"></div><div class="cap"><h3>Standard house clean</h3><p>Floors, dusting, kitchen and bathrooms, once or on a schedule. We send the same cleaner each time whenever we can.</p><button data-pick="regular"></button></div></li>
+    <li><div class="ph"><img src="img/k0.webp" alt="" loading="lazy" style="object-position:50% 70%"></div><div class="cap"><h3>Kitchen deep clean</h3><p>Grease off the range hood, backsplash, stovetop and cabinets, inside and out.</p><button data-pick="kitchen"></button></div></li>
+    <li><div class="ph"><img src="img/bath.webp" alt="" loading="lazy" style="object-position:50% 80%"></div><div class="cap"><h3>Bathroom deep clean</h3><p>Hard water stains, grout, glass and faucets, scrubbed and dried.</p><button data-pick="bathroom"></button></div></li>
+    <li><div class="ph"><img src="img/sofa.webp" alt="" loading="lazy" style="object-position:50% 62%"></div><div class="cap"><h3>Upholstery and rugs</h3><p>Vacuum, shampoo and extraction. Dry enough to sit on in about 4 hours.</p><button data-pick="sofa"></button></div></li>
+    <li><div class="ph"><img src="img/empty.webp" alt="" loading="lazy" style="object-position:50% 100%"></div><div class="cap"><h3>Move-in or move-out</h3><p>An empty home, cleaned top to bottom before the boxes arrive or the keys go back.</p><button data-pick="move"></button></div></li>
+    <li><div class="ph"><img src="img/office.webp" alt="" loading="lazy" style="object-position:50% 90%"></div><div class="cap"><h3>Office clean</h3><p>Desks, floors, break room and restrooms, before your team gets in.</p><button data-pick="office"></button></div></li>
   </ul>
+  <div class="wrap"><div class="idx" id="idx"></div></div>
 </section>
 
 <style>
@@ -127,7 +139,7 @@ img{display:block;max-width:100%}a{color:inherit}button,input{font:inherit;color
 .cmp i::after{content:"";position:absolute;top:50%;left:50%;width:62px;height:62px;margin:-31px;border-radius:50%;background:var(--sun) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30' fill='none' stroke='%2307292f' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 9l-6 6 6 6M20 9l6 6-6 6'/%3E%3C/svg%3E") center/30px no-repeat;box-shadow:0 8px 24px rgba(7,41,47,.4);transition:transform .1s ease-out}
 .cmp.grab i::after{transform:scale(.94)}
 .cmp input:focus-visible~i::after{outline:3px solid #fff;outline-offset:3px}
-.cmp span{position:absolute;z-index:2;bottom:20px;padding:8px 16px;border-radius:99px;background:rgba(255,255,255,.94);color:var(--ink);font-size:15px;font-weight:600;pointer-events:none}
+.cmp span{position:absolute;z-index:2;bottom:20px;padding:7px 13px;border-radius:6px;background:rgba(255,255,255,.94);color:var(--ink);font-size:15px;font-weight:600;pointer-events:none}
 .cmp .l{left:20px}.cmp .r{right:20px}
 @media(max-width:760px){#difference .wrap{grid-template-columns:minmax(0,1fr)}.cmp{height:460px}}
 </style>
@@ -138,91 +150,80 @@ img{display:block;max-width:100%}a{color:inherit}button,input{font:inherit;color
 </section>
 
 <style>
-.rooms{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);margin-top:clamp(36px,5vw,64px);align-items:start}
-[role=tablist] button{display:block;width:100%;padding:12px 0;border:0;background:none;text-align:left;transform-origin:0 50%;font-size:clamp(26px,2.9vw,38px);font-weight:620;font-stretch:108%;letter-spacing:-.03em;line-height:1.1;color:#5d777e}
-@media(hover:hover){[role=tablist] button:hover{color:var(--ink)}}
-[role=tablist] [aria-selected=true]{color:var(--ink)}[role=tablist] [aria-selected=true] span{box-shadow:inset 0 -.34em var(--sun)}
-.rooms img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:26px;background:var(--sky)}
-.rooms h3{padding-bottom:12px}.rooms ul+h3{margin-top:30px}
-.rooms li{position:relative;padding:9px 0 9px 32px;border-top:1px solid var(--line)}
-.rooms li::before{content:"";position:absolute;left:4px;top:14px;width:13px;height:7px;border:solid var(--teal);border-width:0 0 2.5px 2.5px;transform:rotate(-45deg)}
-@media(max-width:900px){.rooms{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}[role=tablist]{grid-column:1/-1;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1*clamp(18px,4vw,40px));padding:4px clamp(18px,4vw,40px)}
-[role=tablist] button{flex:none;width:auto;min-height:46px;padding:0 20px;border-radius:99px;background:var(--mist);font-size:17px;letter-spacing:-.01em;color:var(--ink)}[role=tablist] [aria-selected=true]{background:var(--sun)}[role=tablist] [aria-selected=true] span{box-shadow:none}}
-@media(max-width:620px){.rooms{grid-template-columns:minmax(0,1fr)}.rooms img{aspect-ratio:4/3}}
+#rooms h2+p{margin-top:16px}
+.sheet{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:48px clamp(24px,3vw,44px);margin-top:clamp(36px,5vw,60px)}
+.sheet h3{padding-bottom:14px;border-bottom:3px solid var(--ink);font-size:24px;letter-spacing:-.022em}
+.sheet li{padding:10px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.35}
+.sheet .deep li{padding-left:22px;position:relative}.sheet .deep li::before{content:"";position:absolute;left:0;top:15px;width:11px;height:11px;background:var(--sun)}
+#rooms mark{background:none;color:inherit;white-space:nowrap}#rooms mark::before{content:"";display:inline-block;width:11px;height:11px;margin-right:8px;background:var(--sun)}
+@media(max-width:980px){.sheet{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.sheet{grid-template-columns:minmax(0,1fr);gap:38px}.room{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}.room h3{grid-column:1/-1}.sheet li{font-size:15px}}
 </style>
 <section id="rooms" class="band"><div class="wrap">
-  <h2>A list for every room, so nothing gets missed.</h2>
-  <div class="rooms">
-    <div role="tablist" aria-label="Rooms" id="tabs"></div>
-    <img id="roomimg" src="img/k0.webp" alt="" loading="lazy">
-    <div id="panel" role="tabpanel" aria-live="polite"><h3>On every visit</h3><ul id="every"></ul><h3>Added on a deep clean</h3><ul id="deep"></ul></div>
-  </div>
+  <h2>The checklist your cleaner works from</h2>
+  <p class="lead">Everything here is done on every visit. Lines with <mark>a yellow square</mark> are added on a deep clean.</p>
+  <div class="sheet" id="sheet"></div>
 </div></section>
 
 <style>
-#book{background:var(--sky)}
-.bk{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(300px,1fr);gap:clamp(28px,5vw,72px);align-items:start;margin-top:clamp(32px,4vw,52px)}
-.bk fieldset+fieldset{margin-top:34px}.bk legend{font-size:21px;font-weight:620;letter-spacing:-.012em;margin-bottom:14px;padding:0}
-.chips{display:flex;flex-wrap:wrap;gap:9px}
-.chips label{position:relative;display:flex;align-items:center;gap:8px;min-height:48px;padding:0 19px;border-radius:99px;background:rgba(255,255,255,.72);font-weight:520;cursor:pointer;transition:background-color .15s ease,transform .1s ease-out}
-@media(hover:hover){.chips label:hover{background:#fff}}.chips input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
-.chips small{font-size:14px;color:var(--soft)}
-.chips label:has(:checked){background:var(--teal);color:#fff}.chips label:has(:checked) small{color:#cfe3e8}
-.chips label:has(:focus-visible){outline:3px solid var(--ink);outline-offset:2px}
-.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin-bottom:12px}
-.days label{flex-direction:column;justify-content:center;gap:0;height:76px;padding:0;border-radius:18px;font-size:22px;line-height:1.15}
-.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}.fields .full{grid-column:1/-1}
-.fields label{display:block;font-size:15px;font-weight:560}
-.fields input{display:block;width:100%;height:54px;margin-top:6px;padding:0 18px;border:2px solid transparent;border-radius:16px;background:#fff;font-size:17px}
-.fields input:focus{outline:0;border-color:var(--teal);box-shadow:none}.fields input[aria-invalid=true]{border-color:#b3261e}
-.err{display:block;min-height:0;font-size:14px;color:#8c1d18;font-weight:560;margin-top:4px}
-.bill{position:sticky;top:84px;background:#fff;border-radius:26px;padding:28px}
-.bill dl{margin:16px 0}.bill dl div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line)}.bill dd{font-variant-numeric:tabular-nums;white-space:nowrap}
-.sum{display:flex;justify-content:space-between;align-items:baseline;font-weight:620}.sum b{font-size:52px;font-weight:660;font-stretch:106%;letter-spacing:-.025em;line-height:1.1;font-variant-numeric:tabular-nums}
-.bill .when{color:var(--soft);font-size:16px}.bill .btn{width:100%;margin-top:18px}.bill .note{margin-top:14px;font-size:14px;color:var(--soft);text-align:center}
-#done h3{font-size:27px;letter-spacing:-.025em}#done pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:16px;background:var(--mist);border-radius:16px;padding:16px 18px;margin:16px 0 0}
-#done .btn+.btn{margin-top:10px}.link{display:block;margin:14px auto 0;padding:10px;border:0;background:none;text-decoration:underline;text-underline-offset:4px}
+#book{background:var(--sky);padding-block:clamp(56px,7vw,96px)}
+.ask{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(280px,1fr);gap:clamp(28px,6vw,88px);align-items:start}
+.prog{display:flex;align-items:center;gap:16px;min-height:44px;font-size:15px;color:#35545c}
+.prog b{margin-left:auto;font-weight:620;color:var(--ink);font-variant-numeric:tabular-nums}
+#back{display:flex;align-items:center;gap:6px;min-height:44px;padding:0 12px 0 4px;margin-left:-4px;border:0;border-radius:8px;background:none;font-weight:620;color:var(--ink);transition:transform .1s ease-out}#back:active{transform:scale(.97)}#back svg{width:18px}
+.track{height:3px;margin:8px 0 clamp(28px,4vw,48px);background:rgba(11,74,82,.18);overflow:hidden}.track i{display:block;height:100%;background:var(--teal);transform:scaleX(0);transform-origin:0 50%;transition:transform .45s var(--out)}
+.stage{position:relative;min-height:470px}
+.q{width:100%}.q.out{position:absolute;inset:0 0 auto;pointer-events:none}
+.q h2:focus-visible{box-shadow:none;outline:0}.q h2{font-size:clamp(32px,4.4vw,54px)}
+.q>p{margin-top:12px;color:#35545c;font-size:18px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:clamp(22px,3vw,36px)}
+.opts button{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:68px;padding:12px 20px;border:0;border-radius:10px;background:#fff;text-align:left;font-size:18px;font-weight:600;letter-spacing:-.01em;line-height:1.25;transition:background-color .15s ease,color .15s ease,transform .1s ease-out}
+.opts button:active{transform:scale(.98)}
+.opts small{flex:none;font-size:15px;font-weight:450;color:var(--soft);letter-spacing:0;font-variant-numeric:tabular-nums}
+@media(hover:hover){.opts button:hover{background:#f3f9fb}}
+.opts [aria-pressed=true]{background:var(--teal)!important;color:#fff}.opts [aria-pressed=true] small{color:#cfe3e8}
+.opts.days{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}.opts.days button{display:block;min-height:104px;font-size:30px;letter-spacing:-.03em;line-height:1.1}.opts.days small{display:block;margin-bottom:6px}
+.q .field{display:flex;gap:10px;margin-top:clamp(22px,3vw,36px);max-width:620px}
+.q input{flex:1;height:68px;padding:0 20px;border:2px solid transparent;border-radius:10px;background:#fff;font-size:22px;font-weight:520;letter-spacing:-.01em}.q input:focus{outline:0;border-color:var(--teal);box-shadow:none}.q input[aria-invalid=true]{border-color:#b3261e}
+.q .btn{min-height:68px;padding:0 30px;font-size:18px}.q .more{margin-top:18px}.q .err{display:block;min-height:24px;margin-top:10px;font-weight:560;color:#8c1d18}
+.send{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(22px,3vw,36px)}
+.bill{background:#fff;padding:26px 26px 30px;clip-path:polygon(0 0,100% 0,100% calc(100% - 9px),97.5% 100%,95% calc(100% - 9px),92.5% 100%,90% calc(100% - 9px),87.5% 100%,85% calc(100% - 9px),82.5% 100%,80% calc(100% - 9px),77.5% 100%,75% calc(100% - 9px),72.5% 100%,70% calc(100% - 9px),67.5% 100%,65% calc(100% - 9px),62.5% 100%,60% calc(100% - 9px),57.5% 100%,55% calc(100% - 9px),52.5% 100%,50% calc(100% - 9px),47.5% 100%,45% calc(100% - 9px),42.5% 100%,40% calc(100% - 9px),37.5% 100%,35% calc(100% - 9px),32.5% 100%,30% calc(100% - 9px),27.5% 100%,25% calc(100% - 9px),22.5% 100%,20% calc(100% - 9px),17.5% 100%,15% calc(100% - 9px),12.5% 100%,10% calc(100% - 9px),7.5% 100%,5% calc(100% - 9px),2.5% 100%,0 calc(100% - 9px))}
+.bill h3{padding-bottom:14px;border-bottom:3px solid var(--ink)}
+.bill li{border-bottom:1px dashed #b7cbd1}
+.bill li button{display:flex;justify-content:space-between;gap:16px;width:100%;min-height:46px;padding:11px 0;border:0;background:none;text-align:left;font-size:16px;line-height:1.4}.bill li span:last-child{flex:none;font-variant-numeric:tabular-nums}
+@media(hover:hover){.bill li button:hover span:first-child{text-decoration:underline;text-underline-offset:4px}}
+.sum{display:flex;justify-content:space-between;align-items:baseline;padding-top:16px;font-weight:620}.sum b{font-size:46px;font-weight:660;font-stretch:106%;letter-spacing:-.03em;line-height:1.1;font-variant-numeric:tabular-nums}
+.bill .note{margin-top:12px;font-size:15px;color:var(--soft)}
 [hidden]{display:none!important}
-@media(max-width:900px){.bk{grid-template-columns:minmax(0,1fr)}.bill{position:static}}
-@media(max-width:480px){.days{grid-template-columns:repeat(4,minmax(0,1fr))}.days label:nth-child(n+5){display:none}.fields{grid-template-columns:1fr}.bill{padding:24px 20px}.chips label{padding:0 16px}}
+@media(max-width:900px){.ask{grid-template-columns:minmax(0,1fr)}.stage{min-height:430px}}
+@media(max-width:560px){.opts{grid-template-columns:minmax(0,1fr);gap:8px}.opts button{min-height:58px;font-size:17px}.opts.days{grid-template-columns:repeat(3,minmax(0,1fr))}.opts.days button{min-height:92px;padding:12px 14px;font-size:26px}.q .field{flex-direction:column}.q input{flex:none;height:62px;font-size:20px}.q .btn{width:100%;min-height:60px}}
 </style>
-<section id="book" class="band"><div class="wrap">
-  <h2>See your price, then pick a time.</h2>
-  <form class="bk" id="form" novalidate>
-    <div>
-      <fieldset><legend>What would you like cleaned?</legend><div class="chips" id="f-service"></div></fieldset>
-      <fieldset><legend id="ask">How big is your home?</legend><div class="chips" id="f-size"></div></fieldset>
-      <fieldset id="rep"><legend>How often?</legend><div class="chips" id="f-repeat"></div></fieldset>
-      <fieldset><legend>Anything extra?</legend><div class="chips" id="f-extra"></div></fieldset>
-      <fieldset><legend>When should we come?</legend><div class="chips days" id="f-day"></div><div class="chips" id="f-slot"></div></fieldset>
-      <fieldset><legend>Where should we go?</legend><div class="fields">
-        <label>Your name<input id="name" autocomplete="name"><span class="err" id="name-e"></span></label>
-        <label>Phone number<input id="phone" type="tel" inputmode="tel" autocomplete="tel"><span class="err" id="phone-e"></span></label>
-        <label class="full">Street address or ZIP code<input id="area" autocomplete="street-address" list="arealist"><span class="err" id="area-e"></span></label><datalist id="arealist"></datalist>
-      </div></fieldset>
-    </div>
-    <aside class="bill" id="bill">
-      <div id="quote"><h3>Your clean</h3><dl id="lines"></dl><div class="sum"><span id="per">Total</span><b id="total"></b></div><p class="when" id="when"></p><button class="btn">Review booking</button><p class="note">Pay after the clean, by card or cash.</p><p class="note">Rather book by phone? <a data-tel data-call href="tel:"></a></p></div>
-      <div id="done" hidden tabindex="-1"><h3>Ready to send</h3><p>Send us this request and we will confirm your cleaner and time.</p><pre id="msg"></pre><a class="btn g" id="wa" href="https://wa.me/"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Send on WhatsApp</a><button type="button" class="btn t" id="copy">Copy request</button><button type="button" class="link" id="edit">Change something</button></div>
-    </aside>
-  </form>
+<section id="book"><div class="wrap ask">
+  <div id="wizard">
+    <div class="prog"><button type="button" id="back"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6"/></svg>Back</button><span id="count"></span><b id="run"></b></div>
+    <div class="track"><i id="fill"></i></div>
+    <div class="stage" id="stage"></div>
+  </div>
+  <aside class="bill"><h3>Your clean</h3><ul id="lines"></ul><div class="sum" id="sum"><span id="per">Total</span><b id="total"></b></div><p class="note" id="hint"></p><p class="note">Rather book by phone? <a data-tel data-call href="tel:"></a></p></aside>
 </div></section>
 
 <style>
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(40px,6vw,76px)}
-.steps li{position:relative;padding:34px 28px 0 0;border-top:6px solid var(--sky)}
-.steps li::before{content:"";position:absolute;top:-15px;left:0;width:24px;height:24px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 6px #fff}
-.steps li:last-child::before{background:var(--sun)}
-.steps p{margin-top:8px;color:var(--soft)}
-@media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr);margin-left:12px}.steps li{border-top:0;border-left:6px solid var(--sky);padding:0 0 34px 32px}.steps li:last-child{border-color:transparent;padding-bottom:0}.steps li::before{top:0;left:-15px}}
+.day{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px clamp(32px,7vw,120px);align-items:start}
+.day .lead{margin-top:20px}.day small{display:block;margin-top:20px;font-size:14px;color:var(--soft)}
+.sms li{display:grid;justify-items:start;margin-top:18px}.sms li:first-child{margin-top:0}
+.sms p{max-width:min(420px,88%);padding:13px 18px;border-radius:20px 20px 20px 5px;background:var(--mist);font-size:18px;line-height:1.38}
+.sms time{margin:0 0 6px 2px;font-size:14px;color:var(--soft)}
+.sms .me{justify-items:end;margin-top:10px}.sms .me p{background:var(--teal);color:#fff;border-radius:20px 20px 5px 20px}
+@media(max-width:820px){.day{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band"><div class="wrap">
-  <h2>What happens on the day</h2>
-  <ol class="steps">
-    <li><h3>We text on the way</h3><p>You get your cleaner's name and arrival time, so there is no waiting around.</p></li>
-    <li><h3>A quick walk-through</h3><p>Show us the problem spots and anything to leave alone. It takes about five minutes.</p></li>
-    <li><h3>We clean from the list</h3><p>Vacuum, cloths and cleaning products all come with us. Stay in or go out.</p></li>
-    <li><h3>You check, then pay</h3><p>Walk through with your cleaner. Pay once you are happy with every room.</p></li>
+<section class="band"><div class="wrap day">
+  <div><h2>You always know who is coming, and when</h2><p class="lead">Your cleaner texts on the way, walks through with you first, and brings the vacuum, cloths and products. You pay after you have checked every room.</p><small>Sample messages</small></div>
+  <ol class="sms">
+    <li><time>8:41 AM</time><p>Hi Ann, it's Rosa from <span data-s="name">Brightsill</span>. I'm about 15 minutes away.</p></li>
+    <li class="me"><p>Thanks! Please start with the kitchen.</p></li>
+    <li><time>8:58 AM</time><p>I'm at the door. Can you show me the problem spots, and anything I should leave alone?</p></li>
+    <li><time>11:20 AM</time><p>All done. Have a look around before I go?</p></li>
+    <li class="me"><p>Looks great. I'll pay by card.</p></li>
   </ol>
 </div></section>
 
@@ -238,23 +239,20 @@ img{display:block;max-width:100%}a{color:inherit}button,input{font:inherit;color
 <section class="promise"><img src="img/dusk.webp" alt="The same living room in the evening, tidy, with the lamp on" loading="lazy"><div class="wrap"><h2>Missed a spot? We come back and clean it free.</h2><p>Tell us within 24 hours and send a photo if you can. We will book the first slot that suits you.</p></div></section>
 
 <style>
-.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:32px clamp(32px,6vw,100px)}
-details{border-bottom:1px solid var(--line)}details:first-child{border-top:1px solid var(--line)}
-summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:21px 0;font-size:20px;font-weight:600;letter-spacing:-.012em;line-height:1.25;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
-summary::after{content:"";flex:none;width:18px;height:18px;background:linear-gradient(var(--teal),var(--teal)) center/18px 2.5px no-repeat,linear-gradient(var(--teal),var(--teal)) center/2.5px 18px no-repeat;transition:transform .25s var(--out)}
-details[open] summary::after{transform:rotate(45deg)}details[open] p{animation:show .25s var(--out)}@keyframes show{from{opacity:0;transform:translateY(-6px)}}#done:not([hidden]){animation:pop .25s var(--out)}@keyframes pop{from{opacity:0;transform:scale(.97)}}details p{padding:0 40px 24px 0;color:var(--soft);max-width:38em}
-@media(max-width:820px){.faq{grid-template-columns:minmax(0,1fr)}}
+.qa{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px clamp(28px,4vw,64px);margin:clamp(36px,5vw,60px) 0 0}
+.qa dt{font-size:20px;font-weight:620;letter-spacing:-.015em;line-height:1.25}.qa dd{margin-top:10px;color:var(--soft);text-wrap:pretty}
+@media(max-width:940px){.qa{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.qa{grid-template-columns:minmax(0,1fr);gap:30px}}
 </style>
-<section id="faq" class="band"><div class="wrap faq">
+<section id="faq" class="band"><div class="wrap">
   <h2>Before you book</h2>
-  <div>
-    <details open><summary>Do I need to be at home?</summary><p>Only to let us in and to check the work at the end. If you will be out, share a door code or leave a key with someone you trust.</p></details>
-    <details><summary>What do you bring?</summary><p>Everything: vacuum, mop, cloths and cleaning products. We only need water and an outlet.</p></details>
-    <details><summary>Are the products safe for children and pets?</summary><p>Tell us when you book and we will use mild, low-smell products. Keep children and pets out of a room until its floor is dry.</p></details>
-    <details><summary>What if I need to reschedule or cancel?</summary><p>Message us up to 24 hours before your visit and there is no charge.</p></details>
-    <details><summary>What if something gets damaged?</summary><p>Tell your cleaner or call us the same day. We will look at it with you and put it right.</p></details>
-    <details><summary>Can I stop a weekly plan?</summary><p>Yes, at any time. There is no contract, and you pay visit by visit.</p></details>
-  </div>
+  <dl class="qa">
+    <div><dt>Do I need to be at home?</dt><dd>Only to let us in and to check the work at the end. If you will be out, share a door code or leave a key with someone you trust.</dd></div>
+    <div><dt>What do you bring?</dt><dd>Everything: vacuum, mop, cloths and cleaning products. We only need water and an outlet.</dd></div>
+    <div><dt>Are the products safe for children and pets?</dt><dd>Tell us when you book and we will use mild, low-smell products. Keep children and pets out of a room until its floor is dry.</dd></div>
+    <div><dt>What if I need to reschedule or cancel?</dt><dd>Message us up to 24 hours before your visit and there is no charge.</dd></div>
+    <div><dt>What if something gets damaged?</dt><dd>Tell your cleaner or call us the same day. We will look at it with you and put it right.</dd></div>
+    <div><dt>Can I stop a weekly plan?</dt><dd>Yes, at any time. There is no contract, and you pay visit by visit.</dd></div>
+  </dl>
 </div></section>
 
 <style>
@@ -262,8 +260,8 @@ details[open] summary::after{transform:rotate(45deg)}details[open] p{animation:s
 .ct{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px clamp(32px,6vw,100px)}
 .ct .big{display:inline-block;margin-top:26px;font-size:clamp(26px,3.6vw,42px);font-weight:600;font-stretch:106%;letter-spacing:-.015em;word-spacing:.08em;text-decoration-color:var(--sun);text-decoration-thickness:3px;text-underline-offset:8px}
 .ct p{margin-top:18px;color:#cfe3e8}.two{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.ct .g{background:#fff;color:#0f6438;}.ct .g:hover{background:var(--mist)}
-#zipf{margin-bottom:34px}#zipf div{display:flex;gap:10px;margin-top:14px}#zipf input{flex:1;height:54px;padding:0 20px;border:0;border-radius:99px;background:#fff;color:var(--ink);font-size:18px}#zipf output{display:block;min-height:26px;margin-top:12px}
-.ct ul{display:flex;flex-wrap:wrap;gap:8px 9px;margin-top:18px}.ct li{padding:9px 17px;border-radius:99px;background:#17606a}
+#zipf{margin-bottom:34px}#zipf div{display:flex;gap:10px;margin-top:14px}#zipf input{flex:1;height:54px;padding:0 20px;border:0;border-radius:10px;background:#fff;color:var(--ink);font-size:18px}#zipf output{display:block;min-height:26px;margin-top:12px}
+.ct .places{font-size:21px;line-height:1.5;color:#fff;margin-top:12px;max-width:26em}
 footer{background:var(--teal);color:#cfe3e8;font-size:15px;padding-bottom:36px}
 footer .wrap>div{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;padding-top:28px;border-top:1px solid #2b6c75}
 footer .logo{color:#fff}footer .logo rect{fill:#fff}footer p{max-width:60ch}
@@ -279,7 +277,7 @@ footer .logo{color:#fff}footer .logo rect{fill:#fff}footer p{max-width:60ch}
 </style>
 <section id="contact" class="band"><div class="wrap ct">
   <div><h2>Rather talk to someone?</h2><a class="big" data-tel data-call href="tel:"></a><p><span data-s="hours"></span><br><a data-mail href="mailto:"></a></p><p data-cred hidden></p><div class="two"><a class="btn" data-call href="tel:"><svg class="ic" aria-hidden="true"><use href="#i-call"/></svg>Call now</a><a class="btn g" data-wa href="https://wa.me/"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>WhatsApp</a></div></div>
-  <div><form id="zipf" novalidate><label for="zip"><h3>Do we clean near you?</h3></label><div><input id="zip" inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="ZIP code"><button class="btn">Check</button></div><output id="zipout" for="zip"></output></form><h3>Where we clean</h3><ul id="areas"></ul><p>Not on the list? Call us. We are often a few streets away.</p></div>
+  <div><form id="zipf" novalidate><label for="zip"><h3>Do we clean near you?</h3></label><div><input id="zip" inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="ZIP code"><button class="btn">Check</button></div><output id="zipout" for="zip"></output></form><h3>Where we clean</h3><p id="areas" class="places"></p><p>Not on the list? Call us. We are often a few streets away.</p></div>
 </div></section>
 </main>
 <footer><div class="wrap"><div><a class="logo" href="#top"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="1" width="20" height="20" rx="4"/><path d="M3 15 17 1h2a4 4 0 0 1 4 4v1L8 21H7a4 4 0 0 1-4-4z" fill="#ffc928"/><rect y="22" width="26" height="4" rx="2"/></svg><span data-s="name">Brightsill</span></a><p>Sample website. The business name, prices, policies and contact details are examples, ready to be replaced with yours.</p></div></div></footer>
@@ -300,12 +298,11 @@ all("[data-call]").forEach(e=>e.href="tel:"+(C.phone.trim()[0]==="+"?"":"+1")+C.
 all("[data-cred]").forEach(e=>{e.textContent=C.credentials;e.hidden=!C.credentials});
 all("[data-mail]").forEach(e=>{e.textContent=C.email;e.href="mailto:"+C.email});
 all("[data-wa]").forEach(e=>e.href=waLink("Hi "+C.name+", I would like to book a clean."));
-$("areas").innerHTML=C.areas.map(a=>`<li>${esc(a)}</li>`).join("");
-$("arealist").innerHTML=C.areas.map(a=>`<option value="${esc(a+", "+C.city)}">`).join("");
+$("areas").textContent=C.areas.slice(0,-1).join(", ")+" and "+C.areas.at(-1)+".";
 
 // ZIP code check
 $("zipf").onsubmit=e=>{e.preventDefault();const z=$("zip").value.trim(),o=$("zipout");if(!/^\d{5}$/.test(z)){o.textContent="Enter a 5-digit ZIP code.";$("zip").focus();return}
-  if(C.zips.includes(z)){o.innerHTML=`Yes, we clean in ${z}. <a href="#book">Book a clean</a>`;if(!S.area){S.area=$("area").value=z}}else o.textContent=`${z} is not on our regular route. Call us and we will tell you if we can make it.`};
+  if(C.zips.includes(z)){o.innerHTML=`Yes, we clean in ${z}. <a href="#book">Book a clean</a>`;S.area=S.area||z;}else o.textContent=`${z} is not on our regular route. Call us and we will tell you if we can make it.`};
 
 // Menu
 const menu=o=>{$("links").classList.toggle("on",o);$("menu").setAttribute("aria-expanded",o)};
@@ -313,16 +310,32 @@ $("menu").onclick=()=>menu($("menu").getAttribute("aria-expanded")!=="true");
 $("links").onclick=e=>e.target.closest("a")&&menu(false);
 addEventListener("keydown",e=>e.key==="Escape"&&menu(false));
 
+const calm=matchMedia("(prefers-reduced-motion:reduce)");
 const fade=e=>calm.matches?0:e.animate([{opacity:.3,filter:"blur(2px)"},{opacity:1,filter:"blur(0)"}],{duration:200,easing:"ease"});
 let booted=0;
-// Services rail
-const rail=$("rail"),go=d=>rail.scrollBy({left:d*408,behavior:"smooth"});
-$("prev").onclick=()=>go(-1);$("next").onclick=()=>go(1);
-rail.onkeydown=e=>{if(e.target===rail&&/Arrow(Left|Right)/.test(e.key)){e.preventDefault();go(e.key==="ArrowLeft"?-1:1)}};
+// Services: slides on its own every 5 seconds. The line under each name is the timer
+const rail=$("rail"),svc=$("services"),cards=[...rail.children],PLAY='<path d="M6 3.500v13l10.5-6.500z"/>',PAUSE=$("play").querySelector("svg").innerHTML;let cur=0,holds={off:1},moving=0;
+$("idx").innerHTML=cards.map((c,i)=>`<button aria-label="${c.querySelector("h3").textContent}" id="ix${i}"><i></i><span>${c.querySelector("h3").textContent}</span></button>`).join("");
+const hold=(k,v)=>{holds[k]=v;svc.classList.toggle("hold",Object.values(holds).some(Boolean))};
+const mark=i=>{cur=i;cards.forEach((c,j)=>c.classList.toggle("on",i===j));[...$("idx").children].forEach((b,j)=>b.setAttribute("aria-current",i===j))};
+const left=i=>cards[i].offsetLeft-cards[0].offsetLeft;
+const slide=i=>{const n=cards.length,w=(i+n)%n,wrap=w!==i;clearTimeout(moving);moving=setTimeout(()=>moving=0,900);mark(w);
+  if(wrap&&!calm.matches){rail.animate([{opacity:1},{opacity:0}],{duration:180,easing:"ease-out",fill:"forwards"}).onfinish=a=>{rail.scrollTo({left:left(w),behavior:"instant"});rail.animate([{opacity:0},{opacity:1}],{duration:320,easing:"cubic-bezier(.23,1,.32,1)"});a.target.cancel()}}
+  else rail.scrollTo({left:left(w),behavior:calm.matches?"instant":"smooth"})};
+$("idx").addEventListener("animationend",()=>slide(cur+1));
+$("idx").onclick=e=>{const b=e.target.closest("button");b&&slide(+b.id.slice(2))};
+$("prev").onclick=()=>slide(cur-1);$("next").onclick=()=>slide(cur+1);
+$("play").onclick=()=>{const p=!holds.user;hold("user",p);$("play").querySelector("svg").innerHTML=p?PLAY:PAUSE;$("play").setAttribute("aria-label",p?"Play the slideshow":"Pause the slideshow")};
+rail.onscroll=()=>{if(moving)return;let b=0,d=1e9;cards.forEach((c,i)=>{const x=Math.abs(left(i)-rail.scrollLeft);if(x<d){d=x;b=i}});if(rail.scrollLeft>=rail.scrollWidth-rail.clientWidth-4)b=cards.length-1;b!==cur&&mark(b)};
+rail.onkeydown=e=>{if(e.target===rail&&/Arrow(Left|Right)/.test(e.key)){e.preventDefault();slide(cur+(e.key==="ArrowLeft"?-1:1))}};
+rail.onpointerenter=e=>e.pointerType==="mouse"&&hold("over",1);rail.onpointerleave=()=>hold("over",0);
+rail.addEventListener("touchstart",()=>hold("touch",1),{passive:true});for(const t of["touchend","touchcancel"])rail.addEventListener(t,()=>setTimeout(()=>hold("touch",0),1500),{passive:true});
+rail.onfocusin=e=>hold("focus",e.target.matches(":focus-visible"));rail.onfocusout=()=>hold("focus",0);
+const railView=new IntersectionObserver(e=>hold("off",!e[0].isIntersecting),{threshold:.35});railView.observe(rail);mark(0);
 
 // Before and after
 // The blade follows the finger 1:1, resists past the edges, and glides to rest on release
-const cmp=$("cmp"),calm=matchMedia("(prefers-reduced-motion:reduce)");let x=.52,v=0,goal=.52,held=null,raf=0,last=0,trail=[];
+const cmp=$("cmp");let x=.52,v=0,goal=.52,held=null,raf=0,last=0,trail=[];
 const put=()=>{const w=cmp.clientWidth,p=Math.max(0,Math.min(1,x));$("before").style.clipPath=`inset(0 ${(1-p)*100}% 0 0)`;$("blade").style.transform=`translateX(${x*w}px)`};
 const step=t=>{let dt=Math.min(.032,(t-last)/1000||.016);last=t;const k=(2*Math.PI/.4)**2,c=2*Math.sqrt(k);for(let n=0;n<4;n++){v+=(k*(goal-x)-c*v)*dt/4;x+=v*dt/4}
   if(Math.abs(goal-x)<.0005&&Math.abs(v)<.002){x=goal;v=0;raf=0;put()}else{put();raf=requestAnimationFrame(step)}};
@@ -336,57 +349,80 @@ const drop=e=>{if(!held||e.pointerId!==held.id)return;const m=held.moved;held=nu
 cmp.onpointerup=cmp.onpointercancel=drop;
 $("wipe").oninput=e=>{x=goal=e.target.value/100;v=0;put()};new ResizeObserver(put).observe(cmp);put();
 
-// Rooms
+// Room checklist
 const ROOMS=[
-["Kitchen","k0.webp","70% 50%",["Counters, sink and stovetop wiped","Cabinet fronts and handles","Outside of fridge and oven","Floor swept and mopped"],["Range hood and filter degreased","Backsplash and grout scrubbed","Inside cabinets, once emptied","Behind and under appliances"]],
-["Bathroom","bath.webp","18% 50%",["Toilet, sink, tub and shower","Mirror and faucets polished","Trash emptied","Floor scrubbed and dried"],["Hard water stains removed","Tile grout scrubbed","Exhaust fan and drain covers","Inside vanity, once emptied"]],
-["Living room","hero.webp","36% 50%",["Surfaces and shelves dusted","Sofa and cushions vacuumed","Light switches and doorknobs","Floor vacuumed and mopped"],["Ceiling fans and lights","Under and behind furniture","Window glass and tracks","Baseboards and door frames"]],
-["Home office","office.webp","14% 50%",["Desks and screens dusted","Chairs wiped or vacuumed","Trash emptied","Floor vacuumed and mopped"],["Keyboards and cables dusted","Shelves cleared and wiped","Window glass and tracks","Chair upholstery shampooed"]]];
-$("tabs").innerHTML=ROOMS.map((r,i)=>`<button type="button" role="tab" id="tab${i}" aria-controls="panel"><span>${r[0]}</span></button>`).join("");
-const room=i=>{const r=ROOMS[i],li=a=>a.map(t=>`<li>${t}</li>`).join("");all("[role=tab]").forEach((b,j)=>{b.setAttribute("aria-selected",i===j);b.tabIndex=i===j?0:-1});$("roomimg").src="img/"+r[1];$("roomimg").alt=r[0]+" after cleaning";$("roomimg").style.objectPosition=r[2];$("every").innerHTML=li(r[3]);$("deep").innerHTML=li(r[4]);$("panel").setAttribute("aria-labelledby","tab"+i)};
-$("tabs").onclick=e=>{const b=e.target.closest("button");if(b&&b.ariaSelected!=="true"){room(+b.id.slice(3));fade($("roomimg"));fade($("panel"))}};
-$("tabs").onkeydown=e=>{const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();const n=(+document.activeElement.id.slice(3)+d+ROOMS.length)%ROOMS.length;room(n);$("tab"+n).focus()}};
-room(0);
+["Kitchen",["Counters, sink and stovetop wiped","Cabinet fronts and handles","Outside of fridge and oven","Floor swept and mopped"],["Range hood and filter degreased","Backsplash and grout scrubbed","Inside cabinets, once emptied","Behind and under appliances"]],
+["Bathroom",["Toilet, sink, tub and shower","Mirror and faucets polished","Trash emptied","Floor scrubbed and dried"],["Hard water stains removed","Tile grout scrubbed","Exhaust fan and drain covers","Inside vanity, once emptied"]],
+["Living room",["Surfaces and shelves dusted","Sofa and cushions vacuumed","Light switches and doorknobs","Floor vacuumed and mopped"],["Ceiling fans and lights","Under and behind furniture","Window glass and tracks","Baseboards and door frames"]],
+["Home office",["Desks and screens dusted","Chairs wiped or vacuumed","Trash emptied","Floor vacuumed and mopped"],["Keyboards and cables dusted","Shelves cleared and wiped","Window glass and tracks","Chair upholstery shampooed"]]];
+const li=a=>a.map(t=>`<li>${t}</li>`).join("");
+$("sheet").innerHTML=ROOMS.map(r=>`<div class="room"><h3>${r[0]}</h3><ul>${li(r[1])}</ul><ul class="deep">${li(r[2])}</ul></div>`).join("");
 
-// Booking
-all("[data-pick]").forEach(b=>{const s=C.services[b.dataset.pick];b.innerHTML=`From ${money(s.options[0][1])}<span>Choose</span>`;b.setAttribute("aria-label",`Choose ${s.name}, from ${money(s.options[0][1])}`)});
-const DAYS=[];for(let i=1;DAYS.length<7&&i<60;i++){const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()+i);if(!C.closedDays.includes(d.getDay()))DAYS.push(d)}
-const f=(d,o)=>d.toLocaleDateString(C.locale,o);
-let S={service:"regular",size:1,repeat:0,extra:[],day:0,slot:0,name:"",phone:"",area:"",done:false};
-const chips=(id,items,on,type="radio")=>$("f-"+id).innerHTML=items.map(([v,t,s],i)=>`<label><input type="${type}" name="${id}" id="${id}-${i}" value="${v}" ${on(v)?"checked":""}><span>${esc(t)}</span>${s?`<small>${esc(s)}</small>`:""}</label>`).join("");
-const pick=k=>{S.service=k;S.size=Math.min(S.size,C.services[k].options.length-1);if(!C.services[k].repeat)S.repeat=0};
-function price(){const s=C.services[S.service],o=s.options[S.size],L=[[`${s.name}, ${o[0]}`,o[1]]];const off=C.repeats[S.repeat];if(off[1])L.push([`${off[0]} discount, ${off[1]}%`,-Math.round(o[1]*off[1]/100)]);S.extra.forEach(i=>L.push(C.extras[i]));return{L,t:L.reduce((a,l)=>a+l[1],0)}}
-function text(){const p=price(),d=DAYS[S.day];return `Booking request for ${C.name}\n${p.L.map(l=>l[0]).filter(t=>!/discount/.test(t)).join("\n")}\n${C.repeats[S.repeat][0]}, ${money(p.t)}${S.repeat?" a visit":""}\n${f(d,{weekday:"long",day:"numeric",month:"long"})}, ${C.slots[S.slot]}\n${S.name}, ${S.phone}\n${S.area}`}
-function draw(){
-  const s=C.services[S.service];
-  chips("service",Object.entries(C.services).map(([k,v])=>[k,v.name]),v=>v===S.service);
-  $("ask").textContent=s.ask;chips("size",s.options.map((o,i)=>[i,o[0]]),v=>v===S.size);
-  $("rep").hidden=!s.repeat;chips("repeat",C.repeats.map((r,i)=>[i,r[0],r[1]?`${r[1]}% off`:""]),v=>v===S.repeat);
-  chips("extra",C.extras.map((x,i)=>[i,x[0],"+"+money(x[1])]),v=>S.extra.includes(v),"checkbox");
-  chips("day",DAYS.map((d,i)=>[i,f(d,{day:"numeric"}),f(d,{weekday:"short"})]),v=>v===S.day);
-  chips("slot",C.slots.map((t,i)=>[i,t]),v=>v===S.slot);bill()}
-function bill(){const p=price();
-  $("lines").innerHTML=p.L.map(l=>`<div><dt>${esc(l[0])}</dt><dd>${l[1]<0?"−":""}${money(Math.abs(l[1]))}</dd></div>`).join("");
-  $("per").textContent=S.repeat?"Each visit":"Total";if($("total").textContent!==money(p.t)){$("total").textContent=money(p.t);booted&&fade($("total"))}
-  $("when").textContent=f(DAYS[S.day],{weekday:"long",day:"numeric",month:"long"})+", "+C.slots[S.slot];
-  $("quote").hidden=S.done;$("done").hidden=!S.done;if(S.done){$("msg").textContent=text();$("wa").href=waLink(text())}}
-const RULES={name:[v=>v.trim().length>1,"Enter your name"],phone:[v=>v.replace(/\D/g,"").length>=10,"Enter a 10-digit phone number"],area:[v=>v.trim().length>2,"Enter your address or ZIP code"]};
-const check=k=>{const ok=RULES[k][0](S[k]);$(k).setAttribute("aria-invalid",!ok);$(k).setAttribute("aria-describedby",k+"-e");$(k+"-e").textContent=ok?"":RULES[k][1];return ok};
-$("form").addEventListener("change",e=>{const t=e.target,n=t.name;if(!n)return;const v=+t.value;
-  if(n==="service")pick(t.value);else if(n==="extra")S.extra=t.checked?[...S.extra,v].sort():S.extra.filter(x=>x!==v);else S[n]=v;
-  S.done=false;if(n==="service"){draw();$(t.id).focus()}else bill()});
-$("form").addEventListener("input",e=>{if(e.target.id in RULES){S[e.target.id]=e.target.value;if($(e.target.id).getAttribute("aria-invalid")==="true")check(e.target.id);if(S.done){S.done=false;bill()}}});
-$("form").onsubmit=e=>{e.preventDefault();const bad=Object.keys(RULES).filter(k=>!check(k));if(bad.length){$(bad[0]).focus();return}S.done=true;bill();$("done").focus({preventScroll:true});$("bill").scrollIntoView({block:"center"})};
-$("edit").onclick=()=>{S.done=false;bill()};
-$("copy").onclick=async()=>{let ok=1;try{await navigator.clipboard.writeText(text())}catch(_){ok=0;getSelection().selectAllChildren($("msg"))}$("copy").textContent=ok?"Copied":"Text selected, copy it now";setTimeout(()=>$("copy").textContent="Copy request",2200)};
-all("[data-pick]").forEach(b=>b.onclick=()=>{pick(b.dataset.pick);S.done=false;draw();$("book").scrollIntoView()});
+// Booking: one question at a time
+all("[data-pick]").forEach(b=>{const s=C.services[b.dataset.pick];b.innerHTML=`From ${money(s.options[0][1])}<span>Book this</span>`;b.setAttribute("aria-label",`Book ${s.name}, from ${money(s.options[0][1])}`)});
+const DAYS=[];for(let i=1;DAYS.length<6&&i<60;i++){const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()+i);if(!C.closedDays.includes(d.getDay()))DAYS.push(d)}
+const f=(d,o)=>d.toLocaleDateString(C.locale,o),longDay=()=>f(DAYS[S.day],{weekday:"long",day:"numeric",month:"long"});
+let S={v:3,step:"service",a:{},service:null,size:0,repeat:0,extra:[],day:0,slot:0,name:"",phone:"",area:""};
+const svcOf=()=>C.services[S.service],off=(n,i)=>n-Math.round(n*C.repeats[i][1]/100),base=()=>svcOf().options[S.size][1];
+const Q={
+  service:{q:"What would you like cleaned?",o:()=>Object.entries(C.services).map(([k,v])=>[k,v.name,"from "+money(v.options[0][1])])},
+  size:{q:()=>svcOf().ask,o:()=>svcOf().options.map((o,i)=>[i,o[0],money(o[1])])},
+  repeat:{q:"How often?",p:"There is no contract, so you can stop at any time.",o:()=>C.repeats.map((r,i)=>[i,r[0],money(off(base(),i))+(i?" a visit":"")])},
+  extra:{q:"Anything extra?",p:"Pick as many as you like, or skip this one.",multi:1,o:()=>C.extras.map((x,i)=>[i,x[0],"+"+money(x[1])])},
+  day:{q:"Which day suits you?",days:1,o:()=>DAYS.map((d,i)=>[i,f(d,{month:"short",day:"numeric"}),f(d,{weekday:"long"})])},
+  slot:{q:"What time should we arrive?",o:()=>C.slots.map((t,i)=>[i,t,""])},
+  name:{q:"What is your name?",i:'autocomplete="name"',ok:v=>v.trim().length>1,e:"Enter your name so we know who to ask for."},
+  phone:{q:()=>`Thanks, ${S.name.trim().split(" ")[0]}. What is your phone number?`,p:"Your cleaner texts this number on the way.",i:'type="tel" inputmode="tel" autocomplete="tel"',ok:v=>v.replace(/\D/g,"").length>=10,e:"Enter a 10-digit phone number."},
+  area:{q:"Where should we go?",p:"A street address is best. A ZIP code is fine for now.",i:'autocomplete="street-address"',ok:v=>v.trim().length>4,e:"Enter your street address or ZIP code."},
+  done:{q:"That is everything. Send us your request."}};
+const steps=()=>Object.keys(Q).filter(k=>k!=="repeat"||!S.service||svcOf().repeat);
+const txt=x=>typeof x==="function"?x():x;
+function price(){if(!S.service)return{L:[],t:0};const o=svcOf().options[S.size],L=[["size",`${svcOf().name}${S.a.size?", "+o[0]:""}`,S.a.size?o[1]:null]];if(!S.a.size)L[0][0]="service";
+  if(S.a.repeat&&S.repeat)L.push(["repeat",`${C.repeats[S.repeat][0]}, ${C.repeats[S.repeat][1]}% off`,off(o[1],S.repeat)-o[1]]);S.extra.forEach(i=>L.push(["extra",...C.extras[i]]));return{L,t:L.reduce((a,l)=>a+(l[2]||0),0)}}
+function text(){const p=price();return `Booking request for ${C.name}\n${p.L.filter(l=>l[0]!=="repeat").map(l=>l[1]).join("\n")}\n${C.repeats[S.repeat][0]}, ${money(p.t)}${S.repeat?" a visit":""}\n${longDay()}, ${C.slots[S.slot]}\n${S.name}, ${S.phone}\n${S.area}`}
+function bill(){const p=price(),L=p.L.map(l=>[l[0],l[1],l[2]==null?"":(l[2]<0?"−":"")+money(Math.abs(l[2]))]);
+  if(S.a.repeat&&!S.repeat)L.push(["repeat","Just once",""]);if(S.a.day)L.push(["day",longDay(),""]);if(S.a.slot)L.push(["slot",C.slots[S.slot],""]);for(const k of["name","phone","area"])if(S.a[k])L.push([k,S[k],""]);
+  $("lines").innerHTML=L.map(l=>`<li><button type="button" data-go="${l[0]}" title="Change this"><span>${esc(l[1])}</span><span>${l[2]}</span></button></li>`).join("");
+  const has=!!S.a.size,t=money(p.t);$("sum").hidden=!has;$("per").textContent=S.repeat?"Each visit":"Total";if($("total").textContent!==t){$("total").textContent=t;booted&&has&&fade($("total"))}
+  $("run").textContent=has?t:"";$("hint").textContent=!L.length?"Your answers and price add up here.":S.step==="done"?"You pay after the clean, by card or cash.":"Tap a line to change it."}
+function view(){const k=S.step,q=Q[k],el=document.createElement("div");el.className="q";
+  let h=`<h2 tabindex="-1" id="qh">${esc(txt(q.q))}</h2>`+(q.p?`<p>${q.p}</p>`:"");
+  if(q.o)h+=`<div class="opts${q.days?" days":""}" role="group" aria-labelledby="qh">${q.o().map(([v,t,s])=>{const on=q.multi?S.extra.includes(v):S.a[k]&&S[k]===v;return `<button type="button" data-v="${v}" aria-pressed="${!!on}">${q.days?`<small>${s}</small>${t}`:`<span>${esc(t)}</span>${s?`<small>${s}</small>`:""}`}</button>`}).join("")}</div>`;
+  if(q.multi)h+=`<button type="button" class="btn t more" data-next>${S.extra.length?"Continue":"No extras, continue"}</button>`;
+  if(q.i)h+=`<form class="field" novalidate><input id="f-${k}" ${q.i} aria-labelledby="qh" aria-describedby="qe" value="${esc(S[k])}"><button class="btn t">Continue</button></form><span class="err" id="qe" role="alert"></span>`;
+  if(k==="done")h+=`<p>We reply to confirm your cleaner and time. Nothing is booked until then.</p><div class="send"><a class="btn g" href="${waLink(text())}"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Send on WhatsApp</a><button type="button" class="btn w" id="copy">Copy request</button></div>`;
+  el.innerHTML=h;return el}
+function show(dir=0){const st=$("stage"),old=st.querySelector(".q:not(.out)"),el=view(),L=steps(),n=L.indexOf(S.step),total=L.length-1;
+  st.querySelectorAll(".out").forEach(e=>e.remove());
+  if(old&&dir&&!calm.matches){old.querySelectorAll("[id]").forEach(e=>e.removeAttribute("id"));old.classList.add("out");old.inert=true;old.animate([{opacity:1,transform:"none"},{opacity:0,transform:`translateX(${-36*dir}px)`}],{duration:180,easing:"cubic-bezier(.23,1,.32,1)",fill:"forwards"}).onfinish=()=>old.remove()}else old?.remove();
+  st.append(el);
+  if(dir){const o={duration:420,easing:"cubic-bezier(.23,1,.32,1)",fill:"backwards"};if(calm.matches)el.animate([{opacity:0},{opacity:1}],{duration:200});
+    else{[...el.children].flatMap(c=>c.matches(".opts")?[...c.children]:[c]).forEach((c,i)=>c.animate([{opacity:0,transform:`translateX(${44*dir}px)`},{opacity:1,transform:"none"}],{...o,delay:70+Math.min(i,8)*35}))}
+    (el.querySelector("input")||$("qh")).focus({preventScroll:true});
+    const top=$("wizard").getBoundingClientRect().top;if(top<60||top>innerHeight*.45)scrollTo({top:scrollY+top-84,behavior:calm.matches?"instant":"smooth"})}
+  $("back").hidden=!n;$("count").textContent=S.step==="done"?"Ready to send":`Question ${n+1} of ${total}`;$("fill").style.transform=`scaleX(${n/total})`;bill()}
+const go=(k,dir)=>{const L=steps();dir??=L.indexOf(k)<L.indexOf(S.step)?-1:1;S.step=k;show(dir)};
+const next=()=>go(steps().find(k=>k!=="done"&&!S.a[k])||"done",1);
+const pick=k=>{if(S.service!==k){S.service=k;S.size=0;S.repeat=0;delete S.a.size;delete S.a.repeat}S.a.service=1};
+let wait=0;
+$("stage").onclick=e=>{const b=e.target.closest("[data-v]"),k=S.step;if(e.target.closest("[data-next]")){S.a.extra=1;return next()}
+  if(e.target.closest("#copy"))return copy();if(!b||wait)return;
+  if(Q[k].multi){const v=+b.dataset.v,on=!S.extra.includes(v);S.extra=on?[...S.extra,v].sort():S.extra.filter(x=>x!==v);b.setAttribute("aria-pressed",on);$("stage").querySelector("[data-next]").textContent=S.extra.length?"Continue":"No extras, continue";return bill()}
+  $("stage").querySelectorAll("[data-v]").forEach(o=>o.setAttribute("aria-pressed",o===b));
+  if(k==="service")pick(b.dataset.v);else{S[k]=+b.dataset.v;S.a[k]=1}bill();
+  wait=setTimeout(()=>{wait=0;next()},calm.matches?0:170)};
+$("stage").onsubmit=e=>{e.preventDefault();const k=S.step,i=$("f-"+k);S[k]=i.value.trim();if(!Q[k].ok(S[k])){i.setAttribute("aria-invalid",true);$("qe").textContent=Q[k].e;i.focus();return}S.a[k]=1;next()};
+$("stage").oninput=e=>{const k=S.step;S[k]=e.target.value;if(e.target.ariaInvalid==="true"&&Q[k].ok(S[k])){e.target.removeAttribute("aria-invalid");$("qe").textContent=""}};
+$("back").onclick=()=>{const L=steps(),n=L.indexOf(S.step);clearTimeout(wait);wait=0;if(n>0)go(L[n-1],-1)};
+$("lines").onclick=e=>{const b=e.target.closest("[data-go]");b&&b.dataset.go!==S.step&&go(b.dataset.go)};
+async function copy(){let ok=1;try{await navigator.clipboard.writeText(text())}catch(_){ok=0}const c=$("copy");c.textContent=ok?"Copied":"Copying is blocked here";setTimeout(()=>c.textContent="Copy request",2200)}
+all("[data-pick]").forEach(b=>b.onclick=()=>{pick(b.dataset.pick);next();$("book").scrollIntoView()});
 
 // Phone booking bar: shown after the hero, hidden while the form is on screen
 const seen={},bar=()=>{$("bar").classList.toggle("on",!seen.hero&&!seen.book);document.querySelector(".dock").classList.toggle("off",!!(seen.book||seen.contact))},io=new IntersectionObserver(es=>{es.forEach(e=>seen[e.target.id||"hero"]=e.isIntersecting);bar()});
 io.observe(document.querySelector(".hero"));io.observe($("book"));io.observe($("contact"));
 
-const start=d=>{if(d&&d.service in C.services)S={...S,...d};Object.keys(RULES).forEach(k=>$(k).value=S[k]);draw()};
-const hot=window.claude?.hot;draw();hot?.snapshot?.(()=>S);hot?.ready&&hot.ready(start);booted=1;
+show();const hot=window.claude?.hot;hot?.snapshot?.(()=>S);hot?.ready&&hot.ready(d=>{if(d&&d.v===3){S=d;show()}});booted=1;
 }
 </script>
 </body>
