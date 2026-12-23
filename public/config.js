@@ -4,7 +4,7 @@ const SITE = {
   name: "Brightsill",
   city: "Austin",
   phone: "(512) 555-0142",       // shown on the page and used by every Call button
-  whatsapp: "",                  // digits only with country code, e.g. "15125550142". Empty lets the visitor pick a contact
+  whatsapp: "15125550142",       // digits only with country code. Sample number: replace with the client's WhatsApp number
   email: "hello@brightsill.example",
   hours: "Monday to Saturday, 8 AM to 6 PM",
   closedDays: [0],               // 0 is Sunday, 6 is Saturday
