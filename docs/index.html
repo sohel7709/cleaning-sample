@@ -301,7 +301,7 @@ footer .logo{color:#fff}footer .logo rect{fill:#fff}footer p{max-width:60ch}
 <div class="bar" id="bar"><a class="btn w" data-call href="tel:+15125550142"><svg class="ic" aria-hidden="true"><use href="#i-call"/></svg>Call</a><a class="btn g" data-wa href="https://wa.me/15125550142"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>WhatsApp</a><a class="btn" href="#book">Book</a></div>
 <div class="dock"><a data-call href="tel:+15125550142" aria-label="Call us"><svg class="ic" aria-hidden="true"><use href="#i-call"/></svg><span data-s="phone"></span></a><a class="g" data-wa href="https://wa.me/15125550142" aria-label="Message us on WhatsApp"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span>WhatsApp</span></a></div>
 
-<script src="config.js?v=2"></script>
+<script src="config.js?v=3"></script>
 <script>
 {
 const $=i=>document.getElementById(i),all=q=>document.querySelectorAll(q),C=SITE;
@@ -316,10 +316,11 @@ all("[data-cred]").forEach(e=>{e.textContent=C.credentials;e.hidden=!C.credentia
 all("[data-mail]").forEach(e=>{e.textContent=C.email;e.href="mailto:"+C.email});
 all("[data-wa]").forEach(e=>e.href=waLink("Hi "+C.name+", I would like to book a clean."));
 $("areas").textContent=C.areas.slice(0,-1).join(", ")+" and "+C.areas.at(-1)+".";
+if(C.personal){document.title=C.name+" (sample website)";const f=document.querySelector("footer p");if(f)f.textContent="Sample website by Buildsoft IT Solutions, made to show "+C.name+" an idea. Not the official site. The phone number, prices and policies are examples.";}
 
 // ZIP code check
 $("zipf").onsubmit=e=>{e.preventDefault();const z=$("zip").value.trim(),o=$("zipout");if(!/^\d{5}$/.test(z)){o.textContent="Enter a 5-digit ZIP code.";$("zip").focus();return}
-  if(C.zips.includes(z)){o.innerHTML=`Yes, we clean in ${z}. <a href="#book">Book a clean</a>`;S.area=S.area||z;}else o.textContent=`${z} is not on our regular route. Call us and we will tell you if we can make it.`};
+  if(C.zips.includes(z)){o.innerHTML=`Yes, we clean in ${z}. <a href="#book">Book a clean</a>`;S.area=S.area||z;}else if(!C.zips.length)o.textContent=`We clean in and around ${C.city}. Book or call us and we will confirm ${z}.`; o.textContent=`${z} is not on our regular route. Call us and we will tell you if we can make it.`};
 
 // Menu
 const menu=o=>{$("links").classList.toggle("on",o);$("menu").setAttribute("aria-expanded",o)};

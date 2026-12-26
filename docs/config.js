@@ -35,3 +35,18 @@ const SITE = {
   extras: [["Inside the fridge", 35], ["Inside the oven", 35], ["Interior windows", 60], ["Laundry, one load", 25]],
   slots: ["8 to 10 AM", "10 AM to 12 PM", "12 to 2 PM", "2 to 4 PM"]
 };
+
+/* Personalise the sample for one business: add ?name=Business%20Name&city=Town to the link.
+   With a name or city in the link, the phone and email switch to obvious examples. */
+(() => {
+  const q = new URLSearchParams(location.search);
+  const clean = s => (s || "").replace(/[<>"]/g, "").replace(/\s+/g, " ").trim().slice(0, 60);
+  const name = clean(q.get("name")), city = clean(q.get("city"));
+  if (!name && !city) return;
+  SITE.personal = true;
+  SITE.phone = "(555) 555-0142";
+  SITE.whatsapp = "15555550142";
+  SITE.email = "hello@yourbusiness.com";
+  if (name) SITE.name = name;
+  if (city) { SITE.city = city; SITE.areas = [city, "the towns nearby"]; SITE.zips = []; }
+})();
